@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> DMR SCHOOL - HCHW</title>
+
+    <link rel="stylesheet" type="text/css" href="Style.css">
+    <link rel="stylesheet" type="text/css" href="dmrschool.css">
+
+    <link rel="stylesheet" href="bootstrap-5.0.2-dist/css/bootstrap.css" type="text/css">
+    <link rel="stylesheet" href="bootstrap-5.0.2-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="bootstrap-5.0.2-dist/js/bootstrap.js" type="text/css">
+
+            <!-- Libraries Stylesheet -->
+            <link href="lib/animate/animate.min.css" rel="stylesheet">
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+            <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+        
+            <!--Jquery -->
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ==" crossorigin="anonymous"></script>
+        
+
+    <!-- CSS only -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha383col-md-3-0evHe/X+R7YkIZDRvuzKMRqM+OrBnVFBL6DOitfPri3col-md-3tjfHxaWutUpFmBp3col-md-3vmVor"
+    crossorigin="anonymous">
+<!-- JavaScript Bundle with Popper -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/js/bootstrap.bundle.min.js"
+    integrity="sha383col-md-3-pprn3073KE6tl6bjs2QrFaJGz5/SUsLqktiwsUTF55Jfv3qYSDhgCecCxMW52nD2"
+    crossorigin="anonymous">
+    </script>
+
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.2.0/css/all.css"
+integrity="sha384-hWVjflwFxL6sNzntih27bfxkr27PmbbK/iSvJ+a4+0owXq79v+lsFkW54bOGbiDQ" crossorigin="anonymous">
+
+    <script type="text/javascript">
+        document.addEventListener("DOMContentLoaded", function () {
+
+            window.addEventListener('scroll', function () {
+
+                if (window.scrollY > 200) {
+                    document.getElementById('navbar_top').classList.add('fixed-top');
+                    // add padding top to show content behind navbar
+                    navbar_height = document.querySelector('.navbar').offsetHeight;
+                    document.body.style.paddingTop = navbar_height + 'px';
+                } else {
+                    document.getElementById('navbar_top').classList.remove('fixed-top');
+                    // remove padding top from body
+                    document.body.style.paddingTop = '0';
+                }
+            });
+        });
+            // DOMContentLoaded  end
+
+    </script>
+    <style type="text/css">
+        .fixed-top {
+            top: -40px;
+            transform: translateY(40px);
+            transition: transform .3s;
+        }
+    </style>
+
+
+</head>
+
+<body>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js" integrity="sha512-Eak/29OTpb36LLo2r47IpVzPBLXnAMPAVypbSZiZ4Qkf8p/7S/XRG5xp7OKWPPYfJT6metI+IORkR5G8F900+g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="js/wow.min.js"></script> 
+        <script>
+            new WOW().init();
+        </script>
+
+
+
+    <!-- navigation bar -->
+    <section>
+        <nav id="navbar_top" class="navbar navbar-expand-lg bg-white">
+            <div class="container">
+                <a class="navbar-brand" href="index.html"><img src="accets/images/hchw old Logo.png" width="200px"
+                        height="50px" alt=""></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main_nav"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="main_nav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html"> Home </a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"> Who we are </a>
+                            <ul class="dropdown-menu dropdown-menu-right">
+                                <li><a class="dropdown-item" href="profile.html" > Profile </a></li>
+                                <li><a class="dropdown-item" href="board_members.html" > Board Members </a></li>
+                                <li><a class="dropdown-item" href="partners.html" > Partners </a></li>
+                                <li><a class="dropdown-item" href="historical_moments.html" > Golden Moments </a></li>
+                            </ul>
+                        </li>
+            
+                        <li class="nav-item dropdown">
+                            <a class="nav-link  dropdown-toggle" href="#" data-bs-toggle="dropdown"> What we do </a>
+                            <ul class="dropdown-menu dropdown-menu-right">
+                                <li><a class="dropdown-item" href="dmrschool.html" > DMR School</a></li>
+                                <li><a class="dropdown-item" href="mobile_clinic.html" > Mobile Clinic </a></li>
+                                <li><a class="dropdown-item" href="smart_centre.html" > Smart Centre </a></li>
+                                <li><a class="dropdown-item" href="udaan.html" > Udaan </a></li>
+                                <li><a class="dropdown-item" href="sahara.html" > Sahara </a></li>
+                                <li><a class="dropdown-item" href="rozgar.html" > Rozgar Konnect </a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"> Donate </a>
+                            <ul class="dropdown-menu dropdown-menu-right">
+                                <li><a class="dropdown-item" href="sponsor_a_child.html" > Sponsor a Child </a></li>
+                                <li><a class="dropdown-item" href="dus_ka_dum.html" > Dus ka Dum </a></li>
+                                <li><a class="dropdown-item" href="donate_news_paper.html" > Donate News Paper </a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="impact.html" > Impact </a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"> Events </a>
+                            <ul class="dropdown-menu dropdown-menu-right">
+                                <li><a class="dropdown-item" href="kerintalu_event.html">Kerintalu</a></li>
+                                <li><a class="dropdown-item" href="kites_event.html">Kites Day</a></li>
+                                <li><a class="dropdown-item" href="darpan_event.html">Darpan</a></li>
+                                <li><a class="dropdown-item" href="bachpan_uthsav_event.html">BachpanUtsav</a></li>
+                                <li><a class="dropdown-item" href="pratibhimb_event.html">Pratibhimb</a></li>
+                            </ul>
+                        </li> 
+                        <div class="d-flex my-2 my-lg-0">
+                            <a href="shop.html" >
+                                <button class="btn btn-outline-danger my-2 my-sm-0" type="submit">SHOP → <i
+                                        class="fas fa-shopping-cart fa-lg fa-fw"></i>
+                                </button>
+                            </a>
+                        </div>
+                    </ul>
+                </div> <!-- navbar-collapse.// -->
+            </div> <!-- container-fluid.// -->
+        </nav>
+    </section>
+
+
+
+    <!-- Home Slider Carousel -->
+    <section>
+        <div class="container-fluid m-0 p-0 animated wow animate__slideInUp" id="Home_Slider">
+            <div id="dmr_home_img" class="carousel slide" data-bs-ride="carousel">
+                <ol class="carousel-indicators">
+                    <li data-bs-target="#dmr_home_img" data-bs-slide-to="0" class="active" aria-current="true"
+                        aria-label="First slide"></li>
+                    <li data-bs-target="#dmr_home_img" data-bs-slide-to="1" aria-label="Second slide"></li>
+                    <li data-bs-target="#dmr_home_img" data-bs-slide-to="2" aria-label="Third slide"></li>
+                    <li data-bs-target="#dmr_home_img" data-bs-slide-to="3" aria-label="Fourth slide"></li>
+                    <li data-bs-target="#dmr_home_img" data-bs-slide-to="4" aria-label="Fifth slide"></li>
+                    <li data-bs-target="#dmr_home_img" data-bs-slide-to="5" aria-label="Sixth slide"></li>
+                    <li data-bs-target="#dmr_home_img" data-bs-slide-to="6" aria-label="Seventh slide"></li>
+                </ol>
+                <div class="carousel-inner" role="listbox">
+
+                    <div class="carousel-item active">
+                        <img src="accets/images/dmr_school/Home_Slider/Prophet.jpg" class="w-100 d-block"
+                            alt="Third slide">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="accets/images/dmr_school/Home_Slider/Rig veda.jpg" class="w-100 d-block"
+                            alt="Third slide">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="accets/images/dmr_school/Home_Slider/Gandhi.jpg" class="w-100 d-block"
+                            alt="Third slide">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="accets/images/dmr_school/Home_Slider/MAKA.jpg" class="w-100 d-block"
+                            alt="Third slide">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="accets/images/dmr_school/Home_Slider/apj AK.jpg" class="w-100 d-block"
+                            alt="Third slide">
+                    </div>                    
+                    <div class="carousel-item">
+                        <img src="accets/images/dmr_school/Home_Slider/Albert Einstien.jpg" class="w-100 d-block"
+                            alt="Third slide">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="accets/images/dmr_school/Home_Slider/kofi annan.jpg" class="w-100 d-block"
+                            alt="Third slide">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#dmr_home_img" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#dmr_home_img" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Gallery | Success Story | Annual Reports -->
+    <section>
+        <div class="container wrapper animated wow animate__slideInUp" id="galssar">
+            <div class="row justify-content-center text-center p-5">
+                <div class="col-lg col-md-6 col-sm-12 col-xs-12 p-3">
+                    <div class="neons">
+                        <a class="text-center"  href="dmr_gallery.html">Gallery</a>
+                    </div>
+                </div>
+                <div class="col-lg col-md-6 col-sm-12 col-xs-12 p-3">
+                    <div class="neons">
+                        <a class="text-center"  href="dmr_school_success_stories.html">Success Story</a>
+                    </div>
+                </div>
+            </div>
+                
+            </div>
+                <!-- <div class="col text-center">
+                    <div class="neons">
+                        <a  href="annualReports.html">Annual Reports</a>
+                    </div>
+                </div> -->
+            </div>
+        </div>
+    </section>
+
+    
+    <!-- About School -->
+    <section>
+        <div class="container-fluid" id="aboutschool">
+            <div class="row" id="heading_background">
+                <div class="col-12">
+                    <h1 class="text-center display-1 p-5">DMR School</h1>
+                </div>
+            </div>
+            <div class="row animated wow animate__slideInUp">
+                <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12 p-0">
+                    <img src="accets/images/dmr_school/About_school/Dmr_Home_img.jpg" class="w-100 d-block h-100"
+                            alt="First slide">
+                </div>
+                <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12 bg-success text-light">
+                    <div class="p-5">
+                        <h3 class="">History of DMR school</h3>
+                    <p class="">
+                        Hyderabad Council of Human Welfare started the full-fledged school in July 2013 to provide free and quality education to children from financially challenged and/or disintegrated families. 
+                        The school offers CBSE and SSC combined education to the students. The timings of the school are from 09.00 am to 04.00 pm. The school is recognized by the Government of Telangana State. <br>
+                        <p><b>Eligibility Criteria</b></p>
+                        Orphan children are always given priority
+                        <ul>
+                            <li> - Children from poor, disadvantaged and disintegrated families</li>
+                            <li> - Children from financially challenged families</li>
+                            <li> - Drop outs but in the school going age</li>
+                            <li> - Children who had never been to school but in the school going age</li>
+                        </ul>
+                    </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Vision | Mission | Goal | Objective -->
+    <section>
+        <div class="container">
+            <div class="row  p-5">
+               <div class="col-12 text-center">
+                <h1 class="display-1">Vision | Mission | Goal | Objective</h1>
+               </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container-fluid animated wow animate__slideInUp">
+            <div id="VMGO" class="carousel slide" data-bs-ride="carousel">
+                <ol class="carousel-indicators">
+                    <li data-bs-target="#VMGO" data-bs-slide-to="0" class="active" aria-current="true" aria-label="First slide"></li>
+                    <li data-bs-target="#VMGO" data-bs-slide-to="1" aria-label="Second slide"></li>
+                    <li data-bs-target="#VMGO" data-bs-slide-to="2" aria-label="Third slide"></li>
+                    <li data-bs-target="#VMGO" data-bs-slide-to="3" aria-label="Third slide"></li>
+                </ol>
+                <div class="carousel-inner" role="listbox">
+                    <div class="carousel-item active">
+                        <div class="row">
+                            <div class="col-lg-4 col-md-6 col-sm-12 col-xs-12 text-center">
+                                <img width="100%" height="auto" src="accets/images/dmr_school/Vision_Mission_Goal_Objective/vision.png" alt="First slide">
+                            </div>
+                            <div class="col-lg-8 col-md-6 col-sm-12 col-xs-12 text-center p-5">
+                                <h3>VISION</h3>
+                                <p>Producing future leaders-efficient and realistic, achieving success in different spheres of life while being responsive and sensitive to the social, ecological and ethical concerns</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row">
+                            <div class="col-lg-4 col-md-6 col-sm-12 col-xs-12 text-center">
+                                <img width="100%" height="auto" src="accets/images/dmr_school/Vision_Mission_Goal_Objective/mission.png" alt="First slide">
+                            </div>
+                            <div class="col-lg-8 col-md-6 col-sm-12 col-xs-12 text-center p-5">
+                                <h3>MISSION</h3>
+                                <p>
+                                    Providing a secure, enabling and nurturing environment where children can grow and develop into responsible and resourceful citizens
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row">
+                            <div class="col-lg-4 col-md-6 col-sm-12 col-xs-12 text-center">
+                                <img width="100%" height="auto" src="accets/images/dmr_school/Vision_Mission_Goal_Objective/goals.png" alt="First slide">
+                            </div>
+                            <div class="col-lg-8 col-md-6 col-sm-12 col-xs-12 text-center p-5">
+                                <h3>GOAL</h3>
+                                <p>The goal of DMR School is two folded. While the focus is on educational mainstreaming of these children, the underlying concern is also the protection and safety of children in their neighborhoods in the absence of parents in the vicinity</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row">
+                            <div class="col-lg-4 col-md-6 col-sm-12 col-xs-12 text-center">
+                                <img width="100%" height="auto" src="accets/images/dmr_school/Vision_Mission_Goal_Objective/Objective.png" alt="First slide">
+                            </div>
+                            <div class="col-lg-8 col-md-6 col-sm-12 col-xs-12">
+                                <h3 class="text-center">OBJECTIVE</h3>
+                                <p> •	Identification and enrollment of deserving children. <br>
+                                    •	Provide counseling to the parents as well as children encouraging them for the enrollment in school and thereafter ensuring the retention of children. <br>
+                                    •	Sensitize parents on issues concerning the safety and protection of children as well as to make them realize the need and importance of education. <br>
+                                    •	Provide quality education using technology wherever necessary and possible thus ensuring children learn in an enabling environment. <br>
+                                    •	Take all necessary steps and ensure that children gets a child friendly atmosphere in school at every level. <br>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#VMGO" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#VMGO" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    
+    <!-- Appeal -->
+    <section>
+    <div class="container">
+        <div class="row p-5">
+            <div class="col-12">
+                <h1 class="text-center display-2">Appeal</h1>
+            </div>
+        </div>
+        <div class="row animated wow animate__slideInUp">
+            <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12 p-3">
+                <img width="100%" src="accets/images/Index/red scroll.jpg" alt="">
+            </div>
+            <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12 p-3">
+                <div class="card-img img-thumbnail shadow-lg">
+                    <img width="100%" src="accets/images/Index/donatenow.jpg" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+    </section>
+
+
+    <!-- Meet Our Teachers -->
+    <!-- <section>
+        <div class="container animated wow animate__slideInUp" id="teachers">
+            <div class="row" id="heading_background">
+                <h1 class="p-5 text-center">MEET OUR TEACHERS</h1>
+            </div>
+
+            <div class="row animated wow animate__slideInUp">
+                <div class="col-lg-3 col-md-6 col-sm-12 col-xs-12">
+                    <div class="card shadow mb-3" style="max-width: 540px;" id="activity">
+                        <div class="row g-0">
+                          <div class="col-md-4">
+                            <img src="accets/images/dmr_school/Meet Our Teachers/Abdur Rahman Teacher.jpg" class="img-fluid rounded-start" alt="...">
+                          </div>
+                          <div class="col-md-8">
+                            <div class="card-body">
+                              <h5 class="card-title">ABDUR RAHMAN</h5>
+                              <p class="card-text"><small class="text-muted">B.Sc/B.Zc/D.El.Ed</small></p>
+                              <p class="card-text"><small class="text-muted">Science</small></p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-12 col-xs-12">
+                    <div class="card shadow mb-3" style="max-width: 540px;" id="activity">
+                        <div class="row g-0">
+                          <div class="col-md-4">
+                            <img src="accets/images/dmr_school/Meet Our Teachers/Karuna.jpg" class="img-fluid rounded-start" alt="...">
+                          </div>
+                          <div class="col-md-8">
+                            <div class="card-body">
+                              <h5 class="card-title">M.KARUNA</h5>
+                              <p class="card-text"><small class="text-muted">D.Ed</small></p>
+                              <p class="card-text"><small class="text-muted">Telugu</small></p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-12 col-xs-12">
+                    <div class="card shadow mb-3" style="max-width: 540px;" id="activity">
+                        <div class="row g-0">
+                          <div class="col-md-4">
+                            <img src="accets/images/dmr_school/Meet Our Teachers/sanjana.jpg" class="img-fluid rounded-start" alt="...">
+                          </div>
+                          <div class="col-md-8">
+                            <div class="card-body">
+                              <h5 class="card-title">SANJANA SAXENA</h5>
+                              <p class="card-text"><small class="text-muted">B.A</small></p>
+                              <p class="card-text"><small class="text-muted">Hindi</small></p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-12 col-xs-12">
+                    <div class="card shadow mb-3" style="max-width: 540px;" id="activity">
+                        <div class="row g-0">
+                          <div class="col-md-4">
+                            <img src="accets/images/dmr_school/Meet Our Teachers/Waseem begum.jpg" class="img-fluid rounded-start" alt="...">
+                          </div>
+                          <div class="col-md-8">
+                            <div class="card-body">
+                              <h5 class="card-title">WASEEM BRGUM</h5>
+                              <p class="card-text"><small class="text-muted">B.Com</small></p>
+                              <p class="card-text"><small class="text-muted">English</small></p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+
+
+    <!-- STUDENTS DETAILS -->
+    <section>
+        <div class="container animated wow animate__slideInUp" id="StuDet" >
+            <div class="row p-5" id="heading_background">
+                <div class="col-12 text-center">
+                    <h1 class="display-1">STUDENT DETAILS</h1>
+                </div>
+            </div>
+            <div class="p-4 animated wow animate__slideInUp" id="studetails" style="background-image: url('accets/images/dmr_school/Student_Details/DgMQMjUX0AEyMxp.jpg'); background-repeat: no-repeat; background-position: center; background-size: cover; background-attachment: fixed;">
+                <div class="row" id="student_details_bg" >
+                    <div class="col-lg-2 col-md-3 col-sm-6 col-xs-12 p-2">
+                        <div class="card opacity-75 h-100 student-details">
+                          <div class="card-body">
+                            <blockquote class="blockquote mb-0">
+                              <h4>LKG (Lower Kindergarten)</h4>
+                              <p class="">Strength 45</p>
+                              <p> <i class="fas fa-male fa-sm fa-fw"></i> 22 <i class="fas fa-female fa-sm fa-fw"></i>23</p>
+                            </blockquote>
+                          </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-3 col-sm-6 col-xs-12 p-2">
+                        <div class="card opacity-75 h-100 student-details">
+                          <div class="card-body">
+                            <blockquote class="blockquote mb-0">
+                              <h4>UKG (Upper Kindergarten)</h4>
+                              <p class="">Strength 38</p>
+                              <p> <i class="fas fa-male fa-sm fa-fw"></i> 16 <i class="fas fa-female fa-sm fa-fw"></i> 22 </p>                        </blockquote>
+                          </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-3 col-sm-6 col-xs-12 p-2">
+                        <div class="card opacity-75 h-100 student-details">
+                          <div class="card-body">
+                            <blockquote class="blockquote mb-0">
+                              <h4>FIRST Standard</h4>
+                              <p class="">Strength 25</p>
+                              <p> <i class="fas fa-male fa-sm fa-fw"></i> 15 <i class="fas fa-female fa-sm fa-fw"></i>10</p>                        </blockquote>
+                          </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-3 col-sm-6 col-xs-12 p-2">
+                        <div class="card opacity-75 h-100 student-details">
+                          <div class="card-body">
+                            <blockquote class="blockquote mb-0">
+                              <h4>SECOND Standard</h4>
+                              <p class="">Strength 49</p>
+                              <p> <i class="fas fa-male fa-sm fa-fw"></i> 25 <i class="fas fa-female fa-sm fa-fw"></i> 24 </p>                        </blockquote>
+                          </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-3 col-sm-6 col-xs-12 p-2">
+                        <div class="card opacity-75 h-100 student-details">
+                          <div class="card-body">
+                            <blockquote class="blockquote mb-0">
+                              <h4>THIRD Standard</h4>
+                              <p class="">Strength 46</p>
+                              <p> <i class="fas fa-male fa-sm fa-fw"></i> 23 <i class="fas fa-female fa-sm fa-fw"></i> 23 </p>                        </blockquote>
+                          </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-3 col-sm-6 col-xs-12 p-2">
+                        <div class="card opacity-75 h-100 student-details">
+                          <div class="card-body">
+                            <blockquote class="blockquote mb-0">
+                              <h4>FOURTH Standard</h4>
+                              <p class="">Strength 40</p>
+                              <p> <i class="fas fa-male fa-sm fa-fw"></i> 19 <i class="fas fa-female fa-sm fa-fw"></i> 21 </p>                        </blockquote>
+                          </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-3 col-sm-6 col-xs-12 p-2">
+                        <div class="card opacity-75 student-details">
+                          <div class="card-body">
+                            <blockquote class="blockquote mb-0">
+                              <h4>FIFTH Standard</h4>
+                              <p class="">Strength 33</p>
+                              <p> <i class="fas fa-male fa-sm fa-fw"></i> 11 <i class="fas fa-female fa-sm fa-fw"></i> 22 </p>                        </blockquote>
+                          </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-3 col-sm-6 col-xs-12 p-2">
+                        <div class="card opacity-75 student-details">
+                          <div class="card-body">
+                            <blockquote class="blockquote mb-0">
+                              <h4>SIXTH Standard</h4>
+                              <p class="">Strength 21</p>
+                              <p> <i class="fas fa-male fa-sm fa-fw"></i> 10 <i class="fas fa-female fa-sm fa-fw"></i> 11 </p>                        </blockquote>
+                          </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-3 col-sm-6 col-xs-12 p-2">
+                        <div class="card opacity-75 student-details">
+                          <div class="card-body">
+                            <blockquote class="blockquote mb-0">
+                              <h4>SEVENTH Standard</h4>
+                              <p class="">Strength 25</p>
+                              <p> <i class="fas fa-male fa-sm fa-fw"></i> 12 <i class="fas fa-female fa-sm fa-fw"></i> 13 </p>                        </blockquote>
+                          </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-3 col-sm-6 col-xs-12 p-2">
+                        <div class="card opacity-75 student-details">
+                          <div class="card-body">
+                            <blockquote class="blockquote mb-0">
+                              <h4>EIGTH Standard</h4>
+                              <p class="">Strength 25</p>
+                              <p> <i class="fas fa-male fa-sm fa-fw"></i> 10 <i class="fas fa-female fa-sm fa-fw"></i> 15 </p>                        </blockquote>
+                          </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-3 col-sm-6 col-xs-12 p-2">
+                        <div class="card opacity-75 student-details">
+                          <div class="card-body">
+                            <blockquote class="blockquote mb-0">
+                              <h4>NINTH Standard</h4>
+                              <p class="">Strength 18</p>
+                              <p> <i class="fas fa-male fa-sm fa-fw"></i> 11 <i class="fas fa-female fa-sm fa-fw"></i> 7 </p>                        </blockquote>
+                          </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-2 col-md-3 col-sm-6 col-xs-12 p-2">
+                        <div class="card opacity-75 student-details">
+                          <div class="card-body">
+                            <blockquote class="blockquote mb-0">
+                              <h4>TENTH Standard</h4>
+                              <p class="">Strength 23</p>
+                              <p> <i class="fas fa-male fa-sm fa-fw"></i> 5 <i class="fas fa-female fa-sm fa-fw"></i> 18 </p>                        </blockquote>
+                          </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <!-- What Paernts say -->
+    <!-- <section>
+        <div class="container" id="parents">
+            <div class="row text-center p-5" id="heading_background">
+                <h1>What Parents Say!</h1>
+            </div>
+            <div class="row">
+                <div class="col">
+                    <div class="card">
+                        <img class="card-img" src="accets/images/dmr_school/What Parents Say/parent (1).jpg" alt="Title">
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card">
+                        <img class="card-img" src="accets/images/dmr_school/What Parents Say/parent (2).jpg" alt="Title">
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card">
+                        <img class="card-img" src="accets/images/dmr_school/What Parents Say/parent (3).jpg" alt="Title">
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card">
+                        <img class="card-img" src="accets/images/dmr_school/What Parents Say/parent (4).jpg" alt="Title">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+
+
+    <!-- student activities -->
+    <section>
+        <div class="container animated wow animate__slideInUp" id="stuactive">
+            <div class="row p-5 text-center" id="heading_background">
+                <div class="col-12">
+                    <h1 class="display-1">Student Activities</h1>
+                </div>
+            </div>
+            <div class="row animated wow animate__slideInUp">
+                <div class="col-lg-3 col-md-6 col-sm-12 col-xs-12 p-3" id="student_activity">
+                    <div class="card shadow" id="activity">
+                        <img class="card-img-top" src="accets/images/dmr_school/Student Activities/Student Activity 1.jpg" alt="Title">
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-12 col-xs-12 p-3" id="student_activity">
+                    <div class="card shadow" id="activity">
+                        <img class="card-img-top" src="accets/images/dmr_school/Student Activities/Student Activity 2.jpg" alt="Title">
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-12 col-xs-12 p-3" id="student_activity">
+                    <div class="card shadow" id="activity">
+                        <img class="card-img-top" src="accets/images/dmr_school/Student Activities/Student Activity 3.jpg" alt="Title">
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-sm-12 col-xs-12 p-3" id="student_activity">
+                    <div class="card shadow" id="activity">
+                        <img class="card-img-top" src="accets/images/dmr_school/Student Activities/Student Activity 4.jpg" alt="Title">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- visitors comment -->
+    <!-- <section>
+        <div class="container" id="comments">
+            <div class="row text-center p-5" id="heading_background">
+                <h1>Visitors Comment</h1>
+            </div>
+
+            <div class="row">
+                <div class="col">
+                    <div class="card text-bg-dark">
+                        <img src="accets/images/dmr_school/Visitors Comments/visitors (1).jpg" class="card-img" alt="...">
+                        <div class="card-img-overlay mt-auto p-5">
+                          <h5 class="card-title">Card title</h5>
+                          <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+                          <p class="card-text disabled float-end">-- Name.</p>
+                        </div>
+                      </div>
+                </div>
+                <div class="col">
+                    <div class="card text-bg-dark">
+                        <img src="accets/images/dmr_school/Visitors Comments/visitors (2).jpg" class="card-img" alt="...">
+                        <div class="card-img-overlay mt-auto p-5">
+                          <h5 class="card-title">Card title</h5>
+                          <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+                          <p class="card-text disabled float-end">-- Name.</p>
+                        </div>
+                      </div>
+                </div>
+                <div class="col">
+                    <div class="card text-bg-dark">
+                        <img src="accets/images/dmr_school/Visitors Comments/visitors (3).jpg" class="card-img" alt="...">
+                        <div class="card-img-overlay mt-auto p-5">
+                          <h5 class="card-title">Card title</h5>
+                          <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
+                          <p class="card-text disabled float-end">-- Name.</p>
+                        </div>
+                      </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+
+    <!-- DMR School Introduction -->
+    <section>
+        <div class="container animated wow animate__slideInUp">
+            <div class="row p-5">
+                <div class="col-12 text-center">
+                    <h1 class="display-1">DMR School Introduction</h1>
+                </div>
+            </div>
+            <div class="row justify-content-center animated wow animate__slideInUp">
+                <div class="col-8">
+                    <div class="card">
+                        <img class="card-img-top" src="accets/images/dmr_school/About_school/DMR School pic.jpg" alt="Title">
+                        <div class="card-body">
+                            <h4 class="card-title text-center p-3">DMR School</h4>
+                            <ul class="card-text blockquote">
+                                <li>
+                                    We work with neglected children (living on streets and in other difficult circumstances) and marginalized urban and rural population, addressing the issues of protection, education, health and livelihoods.
+                                </li>
+                                <li>
+                                    We have reached out to more than 1,27,772 children as on 31st March 2018
+                                </li>
+                                <li>
+                                    While working with children living on streets and in other difficult circumstances, we have realized that all our efforts are focused upon curative aspects that starts once the child leaves his/her home and lands on street living all alone or in any other crisis situation.
+                                </li>
+                                <li>
+                                    As a result, most of our beneficiaries need the services of Residential Care Centre and the whole long process whereby they de learn their learnings and get on to the track of rehabilitation
+                                </li>
+                                <li>
+                                    The entire process of rehabilitation and mainstreaming is not only time consuming but also involves huge cost.
+                                </li>
+                                <li>
+                                    Next, proportionate to the number of children we rehabilitate in a year, the number of children coming on the streets is much higher
+                                </li>
+                                <li>
+                                    Thus, we started thinking in terms of including and addressing the preventive aspect also along with curative and rehabilitative option with regard to these children
+                                </li>
+                                <li>
+                                    We felt that it is imperative for us to address the issue of prevention of children from coming on to the streets in order to complete the continuum of care for these children
+                                </li>
+                                <li>
+                                    Available data support and the rich experience gained during the long period of working with children and their families confirmed that children who are orphans; who have single parent; who have both parents but both involved in daily wage earning are devoid of care and parenting and therefore highly vulnerable and at risk of leaving their home and landing on streets
+                                </li>
+                                <li>
+                                    It is observed that while the parents are at work, the children who do not go to school loiter in the neighborhood the whole day
+                                </li>
+                                <li>
+                                    As they grow up their loitering does not restrict to their neighborhood alone and it extends for beyond which could be detrimental for children. 
+                                </li>
+                                <li>
+                                    It is easier for such children to think in terms of staying on their own on streets with other peers
+                                </li>
+                                <li>
+                                    HCHW has been working with children living on streets and in other difficult situations through its
+                                    project entitled Rescue, Rehabilitation and Mainstreaming of Children (RRMC) launched in 1993
+                                    addressing the issue of child rights focused upon protection, education, health and livelihoods.
+                                </li>
+                                <li>
+                                    Education is one of the best mechanisms to ensure the protection of children while the parents are at
+                                    work during the day time. It is believed that engaging and imparting education to children is the best
+                                    option to address the issues of protection, wellbeing and safeguarding their rights.
+                                </li>
+                                <li>
+                                    As a result a beginning was made in July 2013 and we succeeded in enrollment of 80 children by end of
+                                    August 2013. DMR School is in fact a platform for such children who cannot afford fees to seek
+                                    education in reputed schools.
+                                </li>
+                                <li>
+                                    It is decided that education will be imparted to the poor and neglected children at free of cost and the
+                                    necessary funds required to operate the school will be raised through sponsorship support from local
+                                    and international donors – individual and organizations.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Thanks to donors -->
+    <!-- <section>
+        <div class="container animated wow animate__slideInUp" id="donors">
+            <div class="row text-center p-5" id="heading_background">
+                <h1>Special Thanks! to Our Long Term Partners</h1>
+            </div>
+            <div class="row text-center justify-content-center p-5 animated wow animate__slideInUp" id="thanks_donors">
+                <div class="col-lg-5 col-md-6 col-sm-12 col-xs-12 m-3 p-5 shadow img-thumbnail">
+                    <img width="100%" src="accets/images/dmr_school/Thanks_to_donors/ESCO Logo.png" alt="">
+                </div>
+                <div class="col-lg-5 col-md-6 col-sm-12 col-xs-12 m-3 p-5 shadow img-thumbnail">
+                    <img width="100%" src="accets/images/dmr_school/Thanks_to_donors/Sponsorship Logo.png" alt="">
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+
+    <!-- Donate Now -->
+    <section>
+        <div class="container-fluid donate my-5 py-5" data-parallax="scroll" style="background-color: rgba(0, 29, 35, .8);">
+            <div class="container py-5">
+                <div class="row g-5 align-items-center">
+                    <div class="col-lg-6 wow fadeIn" data-wow-delay="0.1s">
+                        <h1 class="text-light p-5">Donate Now <br> <span class="display-6">– A child cannot wait</span>  </h1>
+                        <a name="" id="" class="donatebtnfinal btn rounded-pill  py-1 px-3 mb-3" href="donate.html" role="button">Donate</a>
+                        <h1 class="display-6 text-white mb-5">Thanks for your generous support. Together we can make a difference. </h1>
+                        <p class="text-white-50 mb-0"></p>
+                    </div>
+                    <div class="col-lg-6 wow fadeIn justify-content-center" data-wow-delay="0.5s">
+                        <div class="h-100 bg-white p-5 text-center">
+                            <div class="row">
+                            <div class="col">
+                                    <img width="220px" height="200px" src="accets/images/QR Code.jpg" alt="">
+                                </div>
+                                <div class="col">
+                                    <img width="220px" height="200px" src="accets/images/UPI Id.jpg" alt="">
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col">
+                                    <a name="" id="" class="btn" href="https://fundraisers.giveindia.org/nonprofits/hyderabad-council-of-human-welfare" role="button">
+                                        <img width="220px" height="200px" src="accets/images/11 Give India.jpg" alt="">
+                                    </a>
+                                </div>
+                                <div class="col">
+                                    <a name="" id="" class="btn" href="https://www.globalgiving.org/donate/27716/hyderabad-council-of-human-welfare" role="button">
+                                        <img width="220px" height="200px" src="accets/images/12 Global Giving.jpg" alt="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- footer-->
+    <section>
+        <footer class="" id="top_footer" style="background-color: #003220;">
+            <div class="container" style="background-color: #003220;">
+                <div class="row" id="footer_menu">
+                    <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 p-3">
+                        <div class="text_footer text-light p-3">
+    
+                            <ul style="list-style: none;">
+                                <li>
+                                    <h4>Find Us at</h4>
+                                </li>
+                                <li> </li>
+                                <li>Hyderabad Council of Human Welfare</li>
+                                <li>#12-2-790/56</li>
+                                <li>Ayodhya Nagar Colony</li>
+                                <li>Mehdipatnam</li>
+                                <li>Hyderabad - 500028</li>
+                                <li>Telangana - INDIA</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 p-3">
+                        <div class="text_footer text-light p-3">
+    
+                            <ul style="list-style: none;">
+                                <li>
+                                    <h4>Quick Links</h4>
+                                </li>
+                                <li>
+                                     
+                                </li>
+                                <li>
+                                    <a class="text-decoration-none text-light"
+                                        href="contact.html">Contact Us</a> <br>
+                                </li>
+                                <li>
+                                    <a class="text-decoration-none text-light"
+                                        href="join_us_as_intern_volunteer.html">Career</a> <br>
+                                </li>
+                                <li>
+                                    <a class="text-decoration-none text-light" href="terms_conditions.html">Terms &
+                                        Conditions</a> <br>
+                                </li>
+                                <li>
+                                    <a class="text-decoration-none text-light" href="privacy_policy.html">Privacy Policy</a>
+                                </li>
+    
+                                <li>
+                                    <a class="text-decoration-none text-light" href="sponsor_a_child.html">Sponsor a
+                                        Child</a> <br>
+                                </li>
+                                <li>
+                                    <a target="_blank"
+                                        class="btn rounded-pill px-5 mt-3 text-decoration-none footer-donate-btn"
+                                        href="donate.html">Donate</a> <br>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 p-3">
+                        <div class="text_footer text-light p-3">
+    
+                            <ul style="list-style: none;">
+                                <li>
+                                    <h4>Contacts</h4>
+                                </li>
+                                <li> </li>
+                                <li>
+                                    Email Address :
+                                    <a class="text-decoration-none text-light" href="mailto:info@hchw.org">
+                                        info@hchw.org</a>
+                                </li>
+                                <li class="mt-3">
+                                    Mobile Number :
+                                    <a class="text-decoration-none text-light " href="tel:+918978984441"> +918978984441</a>
+                                </li>
+                                <li>
+                                    <a class="text-decoration-none text-light " href="tel:+918019088778"> +918019088778</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 p-3">
+                        <div class="text_footer text-light p-3">
+                            <div class="map_text">
+                                <h4>Map</h4>
+                                <h6> </h6>
+                            </div>
+                            <div class="google-map">
+                                <iframe frameborder="0" style="border: 0" width="100%"
+                                    src="https://www.google.com/maps/embed/v1/place?key=AIzaSyA0Dx_boXQiwvdz8sJHoYeZNVTdoWONYkU&amp;q=place_id:ChIJL_T7hhyXyzsR-730iOCU0Oc"
+                                    allowfullscreen="">
+                                </iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container-fluid p-3" style="background-color: #002416;">
+                <div class="" id="follow_footer">
+                    <div class="row justify-content-center">
+                        <div class="col-12 text-center text-light">
+                            <h1>Follow Us On</h1>
+                        </div>
+                        <div class="col-lg-4 col-md-6 col-sm-4 col-xs-12 text-center">
+                            <a target="_blank" href="https://www.instagram.com/hchworg"><img width="50px" class="m-1 p-1"
+                                    src="accets/images/instagram.png" alt="instagram"></a>
+                            <a target="_blank" href="https://www.facebook.com/profile.php?id=100086393353962"><img
+                                    width="50px" class="m-1 p-1" src="accets/images/facebook.png" alt="Facebook"></a>
+                            <a target="_blank" href="https://www.twitter.com/hchworg"><img width="50px" class="m-1 p-1"
+                                    src="accets/images/twitter.png" alt="Twitter"></a>
+                            <a target="_blank" href="https://www.youtube.com/channel/UCzJV61ZLWmTgltaqQ3CvvHA"><img
+                                    width="50px" class="m-1 p-1" src="accets/images/youtube.png" alt="fa-youtube"></a>
+                            <a target="_blank"
+                                href="https://www.linkedin.com/in/hyderabad-council-of-human-welfare-hchw-39b7b4252/"><img
+                                    width="50px" class="m-1 p-1" src="accets/images/linkedin.png" alt="LinkedIn"></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container-fluid" style="background-color: #001d16;">
+                <div class="row justify-content-center">
+                    <div class="col-6 p-3">
+                        <p class="text-center text-light">
+                            <i class="fas fa-copyright fa-lg fa-fw"></i> 2022 | HCHW - All Rights Reserved
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </section>
+
+</body>
+
+</html>

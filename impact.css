@@ -1,0 +1,43 @@
+
+
+div.projects{
+    background: linear-gradient(to right,skyblue,violet,lightgreen);
+}
+
+
+.impact-pages{
+    position: relative; 
+    width: 360px; 
+    height: 320px;
+}
+.image{
+    position: absolute; 
+    width: 360px;
+}
+
+.black-shade{
+    background-color: black; 
+    position: absolute;
+    width: 100%; 
+    height: 320px; 
+    opacity: 50%;
+}
+.text-box{
+    position: absolute; 
+    transform: translate(-50%, -50%); 
+    top: 50%; 
+    left: 50%; 
+    color: white; 
+    line-height: 5rem;
+}
+.text-box a{
+    background-color: #ffffff;
+    color: #000;
+    outline: none;
+}
+.text-box a:hover{
+    background-color: #ffdd01;
+    color: #000;
+    outline: none;
+    border: none;
+}

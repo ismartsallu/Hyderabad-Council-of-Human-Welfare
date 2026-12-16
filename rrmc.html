@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <title>RRMC - HCHW</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" type="text/css" href="rrmc.css">
+    <link rel="stylesheet" type="text/css" href="Style.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Roboto:400,400i,500,500i,700,700i" rel="stylesheet">
+    
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!--Jquery -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ==" crossorigin="anonymous"></script>
+
+    <!-- CSS only -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha383col-md-3-0evHe/X+R7YkIZDRvuzKMRqM+OrBnVFBL6DOitfPri3col-md-3tjfHxaWutUpFmBp3col-md-3vmVor" crossorigin="anonymous">
+
+    <!-- JavaScript Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/js/bootstrap.bundle.min.js" integrity="sha383col-md-3-pprn3073KE6tl6bjs2QrFaJGz5/SUsLqktiwsUTF55Jfv3qYSDhgCecCxMW52nD2" crossorigin="anonymous"> </script>
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.2.0/css/all.css" integrity="sha384-hWVjflwFxL6sNzntih27bfxkr27PmbbK/iSvJ+a4+0owXq79v+lsFkW54bOGbiDQ" crossorigin="anonymous">
+
+    <script type="text/javascript">
+        document.addEventListener("DOMContentLoaded", function () {
+
+            window.addEventListener('scroll', function () {
+
+                if (window.scrollY > 200) {
+                    document.getElementById('navbar_top').classList.add('fixed-top');
+                    // add padding top to show content behind navbar
+                    navbar_height = document.querySelector('.navbar').offsetHeight;
+                    document.body.style.paddingTop = navbar_height + 'px';
+                } else {
+                    document.getElementById('navbar_top').classList.remove('fixed-top');
+                    // remove padding top from body
+                    document.body.style.paddingTop = '0';
+                }
+            });
+        });
+    </script>
+
+    <style type="text/css">
+        .fixed-top {
+            top: -40px;
+            transform: translateY(40px);
+            transition: transform .3s;
+        }
+    </style>
+</head>
+
+<body>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js" integrity="sha512-Eak/29OTpb36LLo2r47IpVzPBLXnAMPAVypbSZiZ4Qkf8p/7S/XRG5xp7OKWPPYfJT6metI+IORkR5G8F900+g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="js/wow.min.js"></script>
+    <script> new WOW().init(); </script>
+
+    <!-- navigation bar -->
+    <section>
+        <nav id="navbar_top" class="navbar navbar-expand-lg bg-white">
+            <div class="container">
+                <a class="navbar-brand" href="index.html"><img src="accets/images/hchw old Logo.png" width="200px"
+                        height="50px" alt=""></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main_nav"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="main_nav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html"> Home </a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"> Who we are </a>
+                            <ul class="dropdown-menu dropdown-menu-right">
+                                <li><a class="dropdown-item" href="profile.html"> Profile </a></li>
+                                <li><a class="dropdown-item" href="board_members.html"> Board Members </a></li>
+                                <li><a class="dropdown-item" href="partners.html"> Partners </a></li>
+                                <li><a class="dropdown-item" href="historical_moments.html"> Golden Moments </a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link  dropdown-toggle" href="#" data-bs-toggle="dropdown"> What we do </a>
+                            <ul class="dropdown-menu dropdown-menu-right">
+                                <li><a class="dropdown-item" href="dmrschool.html"> DMR School</a></li>
+                                <li><a class="dropdown-item" href="mobile_clinic.html"> Mobile Clinic </a></li>
+                                <li><a class="dropdown-item" href="smart_centre.html"> Smart Centre </a></li>
+                                <li><a class="dropdown-item" href="udaan.html"> Udaan </a></li>
+                                <li><a class="dropdown-item" href="sahara.html"> Sahara </a></li>
+                                <li><a class="dropdown-item" href="rozgar.html"> Rozgar Konnect </a></li>
+
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"> Donate </a>
+                            <ul class="dropdown-menu dropdown-menu-right">
+                                <li><a class="dropdown-item" href="sponsor_a_child.html"> Sponsor a Child </a></li>
+                                <li><a class="dropdown-item" href="dus_ka_dum.html"> Dus ka Dum </a></li>
+                                <li><a class="dropdown-item" href="donate_news_paper.html"> Donate News Paper </a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="impact.html"> Impact </a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"> Events </a>
+                            <ul class="dropdown-menu dropdown-menu-right">
+                                <li><a class="dropdown-item" href="kerintalu_event.html">Kerintalu</a></li>
+                                <li><a class="dropdown-item" href="kites_event.html">Kites Day</a></li>
+                                <li><a class="dropdown-item" href="darpan_event.html">Darpan</a></li>
+                                <li><a class="dropdown-item" href="bachpan_uthsav_event.html">BachpanUtsav</a></li>
+                                <li><a class="dropdown-item" href="pratibhimb_event.html">Pratibhimb</a></li>
+                            </ul>
+                        </li>
+                        <div class="d-flex my-2 my-lg-0">
+                            <a href="shop.html">
+                                <button class="btn btn-outline-danger my-2 my-sm-0" type="submit">SHOP → <i
+                                        class="fas fa-shopping-cart fa-lg fa-fw"></i>
+                                </button>
+                            </a>
+                        </div>
+                    </ul>
+                </div>
+            </div> 
+        </nav>
+    </section>
+
+   
+    
+    <section>
+        <div id="rrmcslider" class="carousel slide" data-bs-ride="carousel">
+            <ol class="carousel-indicators">
+                <li data-bs-target="#rrmcslider" data-bs-slide-to="0" class="active" aria-current="true" aria-label="First slide"></li>
+                <li data-bs-target="#rrmcslider" data-bs-slide-to="1" aria-label="Second slide"></li>
+                <li data-bs-target="#rrmcslider" data-bs-slide-to="2" aria-label="Third slide"></li>
+                <li data-bs-target="#rrmcslider" data-bs-slide-to="3" aria-label="Fourth slide"></li>
+                <li data-bs-target="#rrmcslider" data-bs-slide-to="4" aria-label="Fifth slide"></li>
+                <li data-bs-target="#rrmcslider" data-bs-slide-to="5" aria-label="Sixth slide"></li>
+                <li data-bs-target="#rrmcslider" data-bs-slide-to="6" aria-label="Seventh slide"></li>
+            </ol>
+            <div class="carousel-inner" role="listbox">
+                <div class="carousel-item active">
+                    <!-- <div class="slider w-100 d-block">
+                        <div class="slider-img">
+                            <img src="accets/images/Projects/rrmc/rrmc.jpg" class="w-100 d-block" alt="First slide">
+                        </div>
+                        <div class="slider-txt">
+                            <h1>MARG</h1>
+                            <p>A Path for Street Children</p>
+                        </div>
+                    </div> -->
+                    <img src="accets/images/Projects/rrmc/Carousel/1.jpg" class="w-100 d-block" alt="First slide">
+                </div>
+                <div class="carousel-item">
+                    <img src="accets/images/Projects/rrmc/Carousel/2.jpg" class="w-100 d-block" alt="Second slide">
+                </div>
+                <div class="carousel-item">
+                    <img src="accets/images/Projects/rrmc/Carousel/3.jpg" class="w-100 d-block" alt="Third slide">
+                </div>
+                <div class="carousel-item">
+                    <img src="accets/images/Projects/rrmc/Carousel/4.jpg" class="w-100 d-block" alt="Fourth slide">
+                </div>
+                <div class="carousel-item">
+                    <img src="accets/images/Projects/rrmc/Carousel/5.jpg" class="w-100 d-block" alt="Fifth slide">
+                </div>
+                <div class="carousel-item">
+                    <img src="accets/images/Projects/rrmc/Carousel/6.jpg" class="w-100 d-block" alt="Sixth slide">
+                </div>
+                <div class="carousel-item">
+                    <img src="accets/images/Projects/rrmc/Carousel/7.jpg" class="w-100 d-block" alt="Seventh slide">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#rrmcslider" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#rrmcslider" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </section>
+
+
+    <section>
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h1 class="display-3 p-5">About RRMC</h1>
+                </div>
+            </div>
+            <div class="row shadow">
+                <div class="col-lg-6 col-sm-12">
+                    <img src="accets/images/Projects/rrmc/cycle.jpg" width="100%" alt="">
+                </div>
+                <div class="col-lg-6 col-sm-12">
+                    <div class="p-5">
+                        <p class="blockquote">
+                            HCHW is focused on the rescue, rehabilitation and mainstreaming of Children who do not know the joys of schooling. This includes children living on streets or railway platforms, slogging as labourers, begging on the streets, scrapping a living as rag pickers or suffering as victims of trafficking and HIV//AIDS.
+                        </p>
+                        <p class="blockquote">
+                            HCHW outreach team/s rescue such kids and put them initially in a transit home, where trained personnel take care of their basic needs. the children get emotional support and are nurtured by trained professionals. Counselors correct children given to wayward behavior.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h1 class="display-3 p-5">Returning back to Home</h1>
+                </div>
+            </div>
+            <div class="row shadow">
+                <div class="col-lg-6 col-sm-12 m-0 p-0">
+                    <img width="100%" height="100%" src="accets/images/Projects/rrmc/re-home.jpg" alt="">
+                </div>
+                <div class="col-lg-6 col-sm-12">
+                    <p class="p-3" style="font-size: 12.5px;">
+                        Mannu, a tiny child of 10 years belongs
+                        to Nibokabirpur, a very remote village
+                        far away from Banaras of Uttar Pradesh
+                        State. He is third in a row of six siblings
+                        of the family. His father works as a daily
+                        wage labour in a cement factory and
+                        mother is a home-maker. His father is
+                        the sole earning member in the family
+                        and the mouths are many, to feed.
+                        Mannu was studying in IIIrd standard in a Government school. Although the school
+                        was not functioning properly, he still continued to go to school. The reason was … the
+                        school used to provide mid-day meal to children. This was the only attraction for
+                        many other children like Mannu as they all belong to poverty-stricken families. The
+                        school stopped the mid-day meal programme and so Mannu also stopped going to
+                        school.
+                        At the very young age of 10, Mannu was asked to supplement the family’s income.
+                        The better option his parents thought was to send him to Mumbai (Bombay) to work
+                        with his maternal uncle. His uncle was a flower vendor. Things worked fast and
+                        Mannu reached Mumbai. After a few days, Mannu had seen the ugly face of his uncle
+                        who used to abuse and harass him. “Har choti si baat peh, Mama bahut gaali galoj
+                        karte the aur maarte bhi the” (for every small thing, my uncle used to abuse me in
+                        filthy language and used to beat me) said Mannu.
+                        Day-by-day the harassment by the uncle increased and Mannu could not bear it any
+                        more. He wanted to go to his parents but, the uncle did not send him. One fine day,
+                        without the knowledge of his uncle, Mannu left the home and reached the Railway
+                        station. He boarded a train, without ticket, thinking that it will take him to Banaras.
+                        He was very much tired and fell asleep. The next day morning when he woke up, to
+                        his surprise and shock he landed in another unknown place …Secunderabad. His
+                        struggle to survive started. Gradually, he picked up the street culture and learned to
+                        live on street.
+                        His life took another turn when he met the street educator of HCHW on the street.
+                        Mannu was not interested to go to home as the life on street looked good to him and
+                        hence, he was motivated to join the Child Development Centre of HCHW. Here,
+                        Mannu found a new world of happy living and joyous childhood. The constant
+                        counselling and motivation by the Counsellor made Mannu to think of his family
+                        again. He agreed to go back to his family. On 10th December 2004, Mannu was
+                        repatriated with his family. Mannu’s joy knew no boundaries when he saw his mother
+                        and other siblings. Tears rolled down on his cheeks. The same was with his mother
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section>
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h1 class="display-3 p-5">Formal Education</h1>
+                </div>
+            </div>
+            <div class="row shadow">
+                <div class="col-lg-6 col-sm-12 m-0 p-0">
+                    <img width="100%" height="100%" src="accets/images/Projects/rrmc/education.jpg" alt="">
+                </div>
+                <div class="col-lg-6 col-sm-12">
+                    <p class="p-5 blockquote">
+                        <span><b>Girl Child Education</b></span> <br>
+                        The Right to Education with special reference to the girl child
+                        education has been one of the key component while designing
+                        the programme itself. HCHW organized a number of
+                        sensitization programmes for parents, rallies and campaigns
+                        as well as motivation camps. As a result, 450 children have
+                        been enrolled into the regular schools seeking formal education.
+                        Among them, 200 girl children are under the sponsorship
+                        programme of HCHW.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h1 class="display-3 p-5">Sports Talent Search Meet</h1>
+                </div>
+            </div>
+            <div class="">
+                <div class="shadow m-3">
+                    <div class="row g-0">
+                      <div class="col-md-3">
+                        <img src="accets/images/Projects/rrmc/stsm 1.jpg" width="100%" height="100%" class="img-fluid rounded-start" alt="...">
+                      </div>
+                      <div class="col-md-9">
+                        <div class="card-body">
+                          <p class="card-text blockquote p-3">
+                            This is an innovative outcome of the interactions and collaborations with Government.
+                            The Sports Authority of Andhra Pradesh has organized the first ever Sports Talent
+                            Search Meet for the children living on streets and specifically for those who are
+                            under the care of HCHW on 31st July and 1st August 2004. It has been organized to
+                            give children from streets and in other difficult circumstances an opportunity where
+                            they can express their hidden talents in games and sports. The event was very
+                            successful and replicated every month for children under the care of other NGOs in
+                            coordination with HCHW.
+                        </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                <div class="shadow m-3">
+                    <div class="row g-0">
+                      <div class="col-md-3">
+                        <img src="accets/images/Projects/rrmc/stsm 2.jpg" width="100%" height="100%" class="img-fluid rounded-start" alt="...">
+                      </div>
+                      <div class="col-md-9">
+                        <div class="card-body">
+                          <p class="card-text blockquote p-3">
+                            Altogether 11 children have been identified as talented boys who need further
+                            grooming. Further two girls and one boy have been admitted in Sports Academies
+                            run by Sports Authority of Andhra Pradesh. This has infact changed the total life of
+                            these kids where the responsibility of their education and further development and
+                            refinement of their skills in respective sports has been taken up by the Government.
+                        </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                <div class="shadow m-3">
+                    <div class="row g-0">
+                      <div class="col-md-3">
+                        <img src="accets/images/Projects/rrmc/stsm 3.jpg" width="100%" height="100%" class="img-fluid rounded-start" alt="...">
+                      </div>
+                      <div class="col-md-9">
+                        <div class="card-body">
+                          <p class="card-text blockquote p-3">
+                            HCHW acknowledges the interest, concern and all efforts of Ms. Sumita Dawra, IAS,
+                            Vice-Chairman and Managing Director, Sports Authority of Andhra Pradesh. It was
+                            infact her personal care and initiative that provided children an opportunity to express
+                            their skills in sports at Lal Bahadur Stadium using all sophisticated aids and
+                            equipments. This would infact be a dream cherished by every child and teenager.
+                            Thank you …. SAAP.
+                        </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- events -->
+    <section>
+        <div class="container">
+            <div class="row">
+                <div class="col-12 p-5">
+                    <img width="100%" class="shadow" src="accets/images/Projects/rrmc/carnival.jpg" alt="">
+                </div>
+                <div class="col-12 p-5">
+                    <img width="100%" class="shadow" src="accets/images/Projects/rrmc/chile-empowerment.jpg" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- child development care Shifted to Secunderabad -->
+    <!-- <section>
+        <div class="container-fluid">
+            <div class="row" style="background-color: #340043;">
+                <div class="col-12">
+                    <h1 class="display-6 mt-5 text-center text-light">Shifting of CDC-Secundrabad</h1>
+                    <p class="blockquote p-5 text-light">
+                        The children under the residential rehabilitation care of Child Development CentreSecunderabad have expressed the need
+                        for shifting it to a better area. The children
+                        have been infact finding it difficult to adjust the hostility of the neighbourhood where a
+                        slum area was adjacent to our centre. Added to it, there have been a few other
+                        problems related to health, hygiene and sanitation which in turn hampering the smooth
+                        functioning of the CDC as well as obstracting a positive change among children.
+                        It is indeed a pleasure to share that CDC-Secunderabad has been shifted to its new
+                        premises at Kavadiguda on 02nd September,2004. The children have got a solace
+                        and the new place can accommodate more than 50 children where they can
+                        comfortably eat, sleep, play, dance and enjoy other facilities.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- completed Projects -->
+    <section>
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h1 class="display-3 p-5">Project Report</h1>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12 g-5">
+                    <div class="card shadow">
+                        <div class="card-body text-center">
+                            <div class="shadow-lg p-5">
+                                <h4 class="card-title">Rescue Rehabilitation and Mainstreaming of Children (RRMC) </h4>
+                                <p class="card-text"> Children living on streets, Children involved in begging and rag picking, Child labour, Orphans/Destituties</p> 
+                            </div>
+                            <div class="row p-3">
+                                <div class="col-lg-6 col-sm-12 g-3"><img class="shadow" width="100%" src="accets/images/Projects/rrmc/rrmc/1.jpg" alt=""></div>
+                                <div class="col-lg-6 col-sm-12 g-3"><img class="shadow" width="100%" src="accets/images/Projects/rrmc/rrmc/2.jpg" alt=""></div>
+                                <div class="col-lg-6 col-sm-12 g-3"><img class="shadow" width="100%" src="accets/images/Projects/rrmc/rrmc/3.jpg" alt=""></div>
+                                <div class="col-lg-6 col-sm-12 g-3"><img class="shadow" width="100%" src="accets/images/Projects/rrmc/rrmc/4.jpg" alt=""></div>
+                            </div>
+                            <div class="row text-start">
+                                <div class="col-lg-6 col-md-6 col-sm-12">
+                                    <div class="table-responsive mt-5">
+                                        <table class="table table-borderless">
+                                            
+                                            <tbody>
+                                                <tr class="">
+                                                    <td scope="row"><img src="accets/images/Impact/region.png" width="30px" height="30px" alt=""></td>
+                                                    <td><span class="">Hyderabad and Secunderabad </span></td>
+                                                </tr>
+                                                <tr class="">
+                                                    <td scope="row"><img src="accets/images/Impact/Location.png" width="30px" height="30px" alt=""></td>
+                                                    <td><span class="">Full fledged Residential Care Centre is located at Esamia Bazar, Near Koti</span></td>
+                                                </tr>
+                                                <tr class="">
+                                                    <td scope="row"><img src="accets/images/Impact/people.jpg" width="30px" height="30px" alt=""></td>
+                                                    <td><span class="">113995</span></td>
+                                                </tr>
+                                                <tr class="">
+                                                    <td scope="row"><img src="accets/images/Impact/budget.png" width="30px" height="30px" alt=""></td>
+                                                    <td><span class="">Rs.12.5 Lakhs</span></td>
+                                                </tr>
+                                                <tr class="">
+                                                    <td scope="row"><img src="accets/images/Impact/Donors.png" width="30px" height="30px" alt=""></td>
+                                                    <td><span class="">Rs.3,05,583</span></td>
+                                                </tr>
+                                                <tr class="">
+                                                    <td scope="row"><img src="accets/images/Impact/2145213.png" width="30px" height="30px" alt=""></td>
+                                                    <td><span class="">Self financed with some corporates support available (Wereldkinderen, Novib,CAF, Unitedway of India, Microsoft and Deloitte)</span></td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                    
+                                </div>
+                                <div class="col-lg-6 col-md-6 col-sm-12">
+                                    <div class="table-responsive mt-5">
+                                        <table class="table table-borderless">
+                                            <tbody>
+                                                <tr class="">
+                                                    <td scope="row"><img src="accets/images/Impact/calendar.png" width="30px" height="30px" alt=""></td>
+                                                    <td><span class="">1993</span></td>
+                                                </tr>
+                                                <tr class="">
+                                                    <td scope="row"><img src="accets/images/Impact/Major results.png" width="30px" height="30px" alt=""></td>
+                                                    <td><span class=""> 113995 Rescued, 20658 Repatriation, 4099 Education </span></td>
+                                                </tr>
+                                                <tr class="">
+                                                    <td scope="row"><img src="accets/images/Impact/Information.png" width="30px" height="30px" alt=""></td>
+                                                    <td><span class=""> The Project continue without any committed funding solely on the  support of few cooperates and other funds raised by the HCHW Team</span></td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>                                
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 g-5">
+                    <div class="card shadow">
+                        <div class="card-body text-center">
+                            <div class="shadow-lg p-5">
+                                <h4 class="card-title">Rescue, Rehabilitation and Restoration of children</h4>
+                                <p class="card-text">* Living on streets * Railway platforms * Children involved in labour, begging and rag picking and those suffering as vivtims of trafficking and HIV/AIDs</p> 
+                            </div>
+                            <div class="row p-3">
+                                <div class="col-lg-6 col-sm-12 g-3"><img class="shadow" width="100%" src="accets/images/Projects/rrmc/rrc/1.jpg" alt=""></div>
+                                <div class="col-lg-6 col-sm-12 g-3"><img class="shadow" width="100%" src="accets/images/Projects/rrmc/rrc/2.jpg" alt=""></div>
+                                <div class="col-lg-6 col-sm-12 g-3"><img class="shadow" width="100%" src="accets/images/Projects/rrmc/rrc/3.jpg" alt=""></div>
+                                <div class="col-lg-6 col-sm-12 g-3"><img class="shadow" width="100%" src="accets/images/Projects/rrmc/rrc/4.jpg" alt=""></div>
+                            </div>
+                            <div class="row text-start">
+                                <div class="col-lg-6 col-md-6 col-sm-12">
+                                    <div class="table-responsive mt-5">
+                                        <table class="table table-borderless">
+                                            
+                                            <tbody>
+                                                <tr class="">
+                                                    <td scope="row"><img src="accets/images/Impact/region.png" width="30px" height="30px" alt=""></td>
+                                                    <td><span class="">Hyderabad and Secunderabad </span></td>
+                                                </tr>
+                                                <tr class="">
+                                                    <td scope="row"><img src="accets/images/Impact/Location.png" width="30px" height="30px" alt=""></td>
+                                                    <td><span class="">Transit Home at Pasha Colony, Tolichowki, Hyderabad</span></td>
+                                                </tr>
+                                                <!-- <tr class="">
+                                                    <td scope="row"><img src="accets/images/Impact/people.jpg" width="30px" height="30px" alt=""></td>
+                                                    <td><span class="">100 Villages in 10 Districts </span></td>
+                                                </tr> -->
+                                                <tr class="">
+                                                    <td scope="row"><img src="accets/images/Impact/budget.png" width="30px" height="30px" alt=""></td>
+                                                    <td><span class="">Rs.6 lakhs </span></td>
+                                                </tr>
+                                                <tr class="">
+                                                    <td scope="row"><img src="accets/images/Impact/Donors.png" width="30px" height="30px" alt=""></td>
+                                                    <td><span class="">Rs.6 lakhs </span></td>
+                                                </tr>
+                                                <tr class="">
+                                                    <td scope="row"><img src="accets/images/Impact/2145213.png" width="30px" height="30px" alt=""></td>
+                                                    <td><span class="">Wereldkinderen</span></td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6 col-md-6 col-sm-12">
+                                    <div class="table-responsive mt-5">
+                                        <table class="table table-borderless">
+                                            <tbody>
+                                                <tr class="">
+                                                    <td scope="row"><img src="accets/images/Impact/calendar.png" width="30px" height="30px" alt=""></td>
+                                                    <td><span class="">2009 - 2012</span></td>
+                                                </tr>
+                                                <tr class="">
+                                                    <td scope="row"><img src="accets/images/Impact/Major results.png" width="30px" height="30px" alt=""></td>
+                                                    <td><span class="">* Total 10225 were rescue * Total 7055 were  Reintegration with  their families * Total 932 were enrolled for formal education * Total 552 were given vocational training * Total 6436 children got benefitted through health check up * Total 9284 given counseling</span></td>
+                                                </tr>
+                                                <tr class="">
+                                                    <td scope="row"><img src="accets/images/Impact/Information.png" width="30px" height="30px" alt=""></td>
+                                                    <td><span class="">It is great the pace of work initiated with the help of ILO and District Collectorate was continued with the support of Wereldkinderen</span></td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 g-5">
+                    <div class="card shadow">
+                        <div class="card-body text-center">
+                            <div class="shadow-lg p-5">
+                                <h4 class="card-title">Educational Mainstreaming of children living on streets and in other difficult circumstances</h4>
+                                <p class="card-text">* Living on streets * Railway platforms * Children involved in labour, begging and rag picking and those suffering as vivtims of trafficking and HIV/AIDs </p> 
+                            </div>
+                            <div class="row p-3">
+                                <div class="col-lg-6 col-sm-12 g-3"><img class="shadow" width="100%" src="accets/images/Projects/rrmc/education/1.jpg" alt=""></div>
+                                <div class="col-lg-6 col-sm-12 g-3"><img class="shadow" width="100%" src="accets/images/Projects/rrmc/education/2.jpg" alt=""></div>
+                                <div class="col-lg-6 col-sm-12 g-3"><img class="shadow" width="100%" src="accets/images/Projects/rrmc/education/3.jpg" alt=""></div>
+                                <div class="col-lg-6 col-sm-12 g-3"><img class="shadow" width="100%" src="accets/images/Projects/rrmc/education/4.jpg" alt=""></div>
+                            </div>
+                            <div class="row text-start">
+                                <div class="col-lg-6 col-md-6 col-sm-12">
+                                    <div class="table-responsive mt-5">
+                                        <table class="table table-borderless">
+                                            
+                                            <tbody>
+                                                <tr class="">
+                                                    <td scope="row"><img src="accets/images/Impact/region.png" width="30px" height="30px" alt=""></td>
+                                                    <td><span class="">Hyderabad </span></td>
+                                                </tr>
+                                                <tr class="">
+                                                    <td scope="row"><img src="accets/images/Impact/Location.png" width="30px" height="30px" alt=""></td>
+                                                    <td><span class=""><span class="">Second Home located at Tolichowki until 2007 and then shifted to pasha colony, Alkapur Township </span></span></td>
+                                                </tr>
+                                                <!-- <tr class="">
+                                                    <td scope="row"><img src="accets/images/Impact/people.jpg" width="30px" height="30px" alt=""></td>
+                                                    <td><span class="">100 Villages in 10 Districts </span></td>
+                                                </tr> -->
+                                                <tr class="">
+                                                    <td scope="row"><img src="accets/images/Impact/budget.png" width="30px" height="30px" alt=""></td>
+                                                    <td><span class="">Rs.5 lakhs </span></td>
+                                                </tr>
+                                                <tr class="">
+                                                    <td scope="row"><img src="accets/images/Impact/Donors.png" width="30px" height="30px" alt=""></td>
+                                                    <td><span class="">Rs.5 lakhs </span></td>
+                                                </tr>
+                                                <tr class="">
+                                                    <td scope="row"><img src="accets/images/Impact/2145213.png" width="30px" height="30px" alt=""></td>
+                                                    <td><span class="">Wereldkinderen</span></td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6 col-md-6 col-sm-12">
+                                    <div class="table-responsive mt-5">
+                                        <table class="table table-borderless">
+                                            <tbody>
+                                                <tr class="">
+                                                    <td scope="row"><img src="accets/images/Impact/calendar.png" width="30px" height="30px" alt=""></td>
+                                                    <td><span class="">1996-2008</span></td>
+                                                </tr>
+                                                <tr class="">
+                                                    <td scope="row"><img src="accets/images/Impact/Major results.png" width="30px" height="30px" alt=""></td>
+                                                    <td><span class=""> * Total 2998 children got benefitted with education through this project </span></td>
+                                                </tr>
+                                                <tr class="">
+                                                    <td scope="row"><img src="accets/images/Impact/Information.png" width="30px" height="30px" alt=""></td>
+                                                    <td><span class="">HCHW was the pioneer in terms of thinking and channelizing the path of children from streets to schoo</span></td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>                                
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 g-5">
+                    <div class="card shadow">
+                        <div class="card-body text-center">
+                            <div class="shadow-lg p-5">
+                                <h4 class="card-title">Integrated program for the Rescue, Rehabilitation and Mainstreaming of Children</h4>
+                                <p class="card-text">* Living on streets * Railway platforms * Children involved in labour, begging and rag picking and those suffering as vivtims of trafficking and HIV/AIDs</p> 
+                            </div>
+                            <div class="row p-3">
+                                <div class="col-lg-4 col-sm-12 g-3"><img class="shadow" width="100%" src="accets/images/Projects/rrmc/Iprrmc/1.jpg" alt=""></div>
+                                <div class="col-lg-4 col-sm-12 g-3"><img class="shadow" width="100%" src="accets/images/Projects/rrmc/Iprrmc/2.jpg" alt=""></div>
+                                <div class="col-lg-4 col-sm-12 g-3"><img class="shadow" width="100%" src="accets/images/Projects/rrmc/Iprrmc/3.jpg" alt=""></div>
+                                <div class="col-lg-4 col-sm-12 g-3"><img class="shadow" width="100%" src="accets/images/Projects/rrmc/Iprrmc/4.jpg" alt=""></div>
+                                <div class="col-lg-4 col-sm-12 g-3"><img class="shadow" width="100%" src="accets/images/Projects/rrmc/Iprrmc/5.jpg" alt=""></div>
+                                <div class="col-lg-4 col-sm-12 g-3"><img class="shadow" width="100%" src="accets/images/Projects/rrmc/Iprrmc/6.jpg" alt=""></div>
+                            </div>
+                            <div class="row text-start">
+                                <div class="col-lg-6 col-md-6 col-sm-12">
+                                    <div class="table-responsive mt-5">
+                                        <table class="table table-borderless">
+                                            
+                                            <tbody>
+                                                <tr class="">
+                                                    <td scope="row"><img src="accets/images/Impact/region.png" width="30px" height="30px" alt=""></td>
+                                                    <td><span class="">Hyderabad and Secunderabad  </span></td>
+                                                </tr>
+                                                <tr class="">
+                                                    <td scope="row"><img src="accets/images/Impact/Location.png" width="30px" height="30px" alt=""></td>
+                                                    <td><span class=""><span class="">* Two child Development Centers one each in Hyderabad and Secunderabad - Full fledged outreach team - Street presence program</span></td>
+                                                </tr>
+                                                <!-- <tr class="">
+                                                    <td scope="row"><img src="accets/images/Impact/people.jpg" width="30px" height="30px" alt=""></td>
+                                                    <td><span class="">100 Villages in 10 Districts </span></td>
+                                                </tr> -->
+                                                <tr class="">
+                                                    <td scope="row"><img src="accets/images/Impact/budget.png" width="30px" height="30px" alt=""></td>
+                                                    <td><span class="">Rs.75 lakhs </span></td>
+                                                </tr>
+                                                <tr class="">
+                                                    <td scope="row"><img src="accets/images/Impact/Donors.png" width="30px" height="30px" alt=""></td>
+                                                    <td><span class="">Rs.75 lakhs </span></td>
+                                                </tr>
+                                                <tr class="">
+                                                    <td scope="row"><img src="accets/images/Impact/2145213.png" width="30px" height="30px" alt=""></td>
+                                                    <td><span class="">NOVIB</span></td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6 col-md-6 col-sm-12">
+                                    <div class="table-responsive mt-5">
+                                        <table class="table table-borderless">
+                                            <tbody>
+                                                <tr class="">
+                                                    <td scope="row"><img src="accets/images/Impact/calendar.png" width="30px" height="30px" alt=""></td>
+                                                    <td><span class="">1996-2006</span></td>
+                                                </tr>
+                                                <tr class="">
+                                                    <td scope="row"><img src="accets/images/Impact/Major results.png" width="30px" height="30px" alt=""></td>
+                                                    <td><span class="">* Total 107051 were rescued * Total 14925 were reintegration with their families * Total 3358 were enrolled for formal education * Total 1585 were given vocational training * Total 13038 children got benefitted through health check up * Total 5302 given counseling</span></td>
+                                                </tr>
+                                                <tr class="">
+                                                    <td scope="row"><img src="accets/images/Impact/Information.png" width="30px" height="30px" alt=""></td>
+                                                    <td><span class="">Novib’s partnership with HCHW was landmark not only in terms of giving a shape to HCHW but also instrumental in a number of new and innovatives in the best interest of children</span></td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- <section>
+        <div class="container-fluid">
+            <div class="row">  
+                <div class="col-lg-6 col-sm-12">
+                    <img width="100%" src="accets/images/Projects/rrmc/return-to-home.jpg" alt="">
+                </div>
+                <div class="col-lg-6 col-sm-12">
+                    <img width="100%" src="accets/images/Projects/rrmc/carnival.jpg" alt="">
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- <section>
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-lg-6 col-sm-12">
+                    <img width="100%" src="accets/images/Projects/rrmc/change.jpg" alt="">
+                </div>
+                <div class="col-lg-6 col-sm-12">
+                    <img width="100%" src="accets/images/Projects/rrmc/reachout.jpg" alt="">
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+
+    <!-- <section>
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-lg-6 col-sm-12">
+                    <img width="100%" src="accets/images/Projects/rrmc/rolemodel.jpg" alt="">
+                </div>
+                <div class="col-lg-6 col-sm-12">
+                    <img width="100%" src="accets/images/Projects/rrmc/chile-empowerment.jpg" alt="">
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+      <!-- Donate Now -->
+      <section>
+        <div class="container-fluid donate my-5 py-5" data-parallax="scroll" style="background-color: rgba(0, 29, 35, .8);">
+            <div class="container py-5">
+                <div class="row g-5 align-items-center">
+                    <div class="col-lg-6 wow fadeIn" data-wow-delay="0.1s">
+                        <h1 class="text-light p-5">Donate Now <br> <span class="display-6">– A child cannot wait</span>  </h1>
+                        <a name="" id="" class="donatebtnfinal btn rounded-pill  py-1 px-3 mb-3" href="donate.html" role="button">Donate</a>
+                        <h1 class="display-6 text-white mb-5">Thanks for your generous support. Together we can make a difference. </h1>
+                        <p class="text-white-50 mb-0"></p>
+                    </div>
+                    <div class="col-lg-6 wow fadeIn justify-content-center" data-wow-delay="0.5s">
+                        <div class="h-100 bg-white p-5 text-center">
+                            <div class="row">
+                            <div class="col">
+                                    <img width="220px" height="200px" src="accets/images/QR Code.jpg" alt="">
+                                </div>
+                                <div class="col">
+                                    <img width="220px" height="200px" src="accets/images/UPI Id.jpg" alt="">
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col">
+                                    <a name="" id="" class="btn" href="https://fundraisers.giveindia.org/nonprofits/hyderabad-council-of-human-welfare" role="button">
+                                        <img width="220px" height="200px" src="accets/images/11 Give India.jpg" alt="">
+                                    </a>
+                                </div>
+                                <div class="col">
+                                    <a name="" id="" class="btn" href="https://www.globalgiving.org/donate/27716/hyderabad-council-of-human-welfare" role="button">
+                                        <img width="220px" height="200px" src="accets/images/12 Global Giving.jpg" alt="">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- footer-->
+    <section>
+        <footer class="" id="top_footer" style="background-color: #003220;">
+            <div class="container" style="background-color: #003220;">
+                <div class="row" id="footer_menu">
+                    <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 p-3">
+                        <div class="text_footer text-light p-3">
+
+                            <ul style="list-style: none;">
+                                <li>
+                                    <h4>Find Us at</h4>
+                                </li>
+                                <li> </li>
+                                <li>Hyderabad Council of Human Welfare</li>
+                                <li>#12-2-790/56</li>
+                                <li>Ayodhya Nagar Colony</li>
+                                <li>Mehdipatnam</li>
+                                <li>Hyderabad - 500028</li>
+                                <li>Telangana - INDIA</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 p-3">
+                        <div class="text_footer text-light p-3">
+
+                            <ul style="list-style: none;">
+                                <li>
+                                    <h4>Quick Links</h4>
+                                </li>
+                                <li>
+                                     
+                                </li>
+                                <li>
+                                    <a class="text-decoration-none text-light"
+                                        href="contact.html">Contact Us</a> <br>
+                                </li>
+                                <li>
+                                    <a class="text-decoration-none text-light"
+                                        href="join_us_as_intern_volunteer.html">Career</a> <br>
+                                </li>
+                                <li>
+                                    <a class="text-decoration-none text-light" href="terms_conditions.html">Terms &
+                                        Conditions</a> <br>
+                                </li>
+                                <li>
+                                    <a class="text-decoration-none text-light" href="privacy_policy.html">Privacy
+                                        Policy</a>
+                                </li>
+
+                                <li>
+                                    <a class="text-decoration-none text-light" href="sponsor_a_child.html">Sponsor a
+                                        Child</a> <br>
+                                </li>
+                                <li>
+                                    <a target="_blank"
+                                        class="btn rounded-pill px-5 mt-3 text-decoration-none footer-donate-btn"
+                                        href="donate.html">Donate</a> <br>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 p-3">
+                        <div class="text_footer text-light p-3">
+
+                            <ul style="list-style: none;">
+                                <li>
+                                    <h4>Contacts</h4>
+                                </li>
+                                <li> </li>
+                                <li>
+                                    Email Address :
+                                    <a class="text-decoration-none text-light" href="mailto:info@hchw.org">
+                                        info@hchw.org</a>
+                                </li>
+                                <li class="mt-3">
+                                    Mobile Number :
+                                    <a class="text-decoration-none text-light " href="tel:+918978984441">
+                                        +918978984441</a>
+                                </li>
+                                <li>
+                                    <a class="text-decoration-none text-light " href="tel:+918019088778">
+                                        +918019088778</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 p-3">
+                        <div class="text_footer text-light p-3">
+                            <div class="map_text">
+                                <h4>Map</h4>
+                                <h6> </h6>
+                            </div>
+                            <div class="google-map">
+                                <iframe frameborder="0" style="border: 0" width="100%"
+                                    src="https://www.google.com/maps/embed/v1/place?key=AIzaSyA0Dx_boXQiwvdz8sJHoYeZNVTdoWONYkU&amp;q=place_id:ChIJL_T7hhyXyzsR-730iOCU0Oc"
+                                    allowfullscreen="">
+                                </iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container-fluid p-3" style="background-color: #002416;">
+                <div class="" id="follow_footer">
+                    <div class="row justify-content-center">
+                        <div class="col-12 text-center text-light">
+                            <h1>Follow Us On</h1>
+                        </div>
+                        <div class="col-lg-4 col-md-6 col-sm-4 col-xs-12 text-center">
+                            <a target="_blank" href="https://www.instagram.com/hchworg"><img width="50px"
+                                    class="m-1 p-1" src="accets/images/instagram.png" alt="instagram"></a>
+                            <a target="_blank" href="https://www.facebook.com/profile.php?id=100086393353962"><img
+                                    width="50px" class="m-1 p-1" src="accets/images/facebook.png" alt="Facebook"></a>
+                            <a target="_blank" href="https://www.twitter.com/hchworg"><img width="50px" class="m-1 p-1"
+                                    src="accets/images/twitter.png" alt="Twitter"></a>
+                            <a target="_blank" href="https://www.youtube.com/channel/UCzJV61ZLWmTgltaqQ3CvvHA"><img
+                                    width="50px" class="m-1 p-1" src="accets/images/youtube.png" alt="fa-youtube"></a>
+                            <a target="_blank"
+                                href="https://www.linkedin.com/in/hyderabad-council-of-human-welfare-hchw-39b7b4252/"><img
+                                    width="50px" class="m-1 p-1" src="accets/images/linkedin.png" alt="LinkedIn"></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container-fluid" style="background-color: #001d16;">
+                <div class="row justify-content-center">
+                    <div class="col-6 p-3">
+                        <p class="text-center text-light">
+                            <i class="fas fa-copyright fa-lg fa-fw"></i> 2022 | HCHW - All Rights Reserved
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </section>
+</body>
+</html>

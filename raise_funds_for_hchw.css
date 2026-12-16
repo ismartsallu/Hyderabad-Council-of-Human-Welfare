@@ -1,0 +1,41 @@
+/* #fundrising{
+    position: relative;
+} */
+#fundrisingbackground{
+    background-image: url('accets/images/RaiseFundsForUs/fundrising.jpg');
+    width: 100%;
+    height: auto;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+
+#risingfundtext{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+#card_text_centre{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+#impactbackgroung{
+    background-image: url('accets/images/RaiseFundsForUs/impact\ bg.jpg');
+    width: 600px;
+    height: auto;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.impacttext{
+    padding: 25px;
+    margin: 80px;
+}

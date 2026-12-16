@@ -1,0 +1,70 @@
+#sponsor_a_child_homePage {
+    position: relative;
+    width: 100%;
+    height: 640px;
+  }
+  
+  #sponsor_a_child_homeoverlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0);
+    transition: background-transition 0.5s ease;
+  }
+  
+  #sponsor_a_child_homePage:hover #sponsor_a_child_homeoverlay {
+    display: block;
+    background: rgba(0, 0, 0, .5);
+  }
+  
+  #sponsor_a_child_homeImg {
+    position: absolute;
+    width: 100%;
+    height: 640px;
+    left: 0;
+  }
+  
+  #sponsor_a_child_hometitle {
+    position: absolute;
+    width: 500px;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    font-weight: 700;
+    font-size: 30px;
+    text-align: center;
+    text-transform: uppercase;
+    color: white;
+    z-index: 1;
+    transition: top .5s ease;
+  }
+  
+  #sponsor_a_child_homePage:hover #sponsor_a_child_hometitle {
+    top: 30%;
+  }
+  
+  #sponsor_a_child_homebutton {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    opacity: 0;
+    transition: opacity .35s ease;
+  }
+  
+  #sponsor_a_child_homebutton a {
+    width: 200px;
+    padding: 12px 48px;
+    text-align: center;
+    color: white;
+    z-index: 1;
+    text-decoration: none;
+  }
+  
+  #sponsor_a_child_homePage:hover #sponsor_a_child_homebutton {
+    opacity: 1;
+  }
+  

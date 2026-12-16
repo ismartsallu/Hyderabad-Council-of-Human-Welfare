@@ -1,0 +1,57 @@
+.wrapper{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+ 
+}
+
+:root {
+  --clr-neon: #ffdd01;
+  --clr-bg: hsl(323 21% 16%);
+}
+
+    .neons a{
+      font-size:25px;
+      height:auto;
+      width:200px;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      cursor: pointer;
+      font-family: "Balsamiq Sans", cursive;
+      text-decoration: none;
+      color: var(--clr-neon);
+      border: var(--clr-neon) 3px solid;
+      background-color:transparent;
+      border-radius: 0.25em;
+      text-shadow: 0 0 0.125em hsl(0 0% 100% / 0.3), 0 0 0.45em currentColor;
+      box-shadow: inset 0 0 0.5em 0 var(--clr-neon), 0 0 0.5em 0 var(--clr-neon);
+      transition:all 0.5s;
+    }
+     
+    .neons a:hover{
+        background-color:var(--clr-neon);
+        color:rgb(0, 0, 0);
+    }
+
+
+    #about_smart_centre{
+      width: 100%;
+      height: 640px;
+    }
+    #about_row{
+      width: 100%;
+      height: 480px;
+    }
+
+    #activity:hover{
+      transform: scale(1.5);
+      transition: 1.5s;
+      z-index: 2;
+    }
+
+    div.smartvmgo:hover{
+      background-color: #ffdd01;
+      
+    }
+  

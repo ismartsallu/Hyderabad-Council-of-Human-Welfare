@@ -1,0 +1,115 @@
+
+body{
+    margin: 0%;
+    padding: 0%;
+  }
+  
+  #sponsor_a_child_homePage {
+      position: relative;
+      width: 100%;
+      height: 640px;
+      margin-top: 200px;
+    }
+    
+    #sponsor_a_child_homeoverlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0);
+      transition: background-transition 0.5s ease;
+    }
+    
+    #sponsor_a_child_homePage:hover #sponsor_a_child_homeoverlay {
+      display: block;
+      background: rgba(0, 0, 0, .5);
+    }
+    
+    #sponsor_a_child_homeImg {
+      position: absolute;
+      width: 100%;
+      height: 640px;
+      left: 0;
+    }
+    
+    #sponsor_a_child_hometitle {
+      position: absolute;
+      width: 500px;
+      left: 50%;
+      top: 40%;
+      transform: translate(-50%, -50%);
+      font-weight: 700;
+      font-size: 30px;
+      text-align: center;
+      text-transform: uppercase;
+      color: white;
+      z-index: 1;
+      transition: top .5s ease;
+    }
+    
+    #sponsor_a_child_homePage:hover #sponsor_a_child_hometitle {
+      top: 30%;
+    }
+    
+    #sponsor_a_child_homebutton {
+      position: absolute;
+      left: 50%;
+      top: 60%;
+      transform: translate(-50%, -50%);
+      text-align: center;
+      opacity: 0;
+      transition: opacity .35s ease;
+    }
+    
+    #sponsor_a_child_homebutton a {
+      width: 200px;
+      padding: 12px 48px;
+      text-align: center;
+      color: white;
+      z-index: 1;
+      text-decoration: none;
+    }
+    
+    #sponsor_a_child_homePage:hover #sponsor_a_child_homebutton {
+      opacity: 1;
+    }
+    
+    .poweroften{
+      text-align: justify;
+    }
+    #power_of_10{
+      color: #ffdd01;
+      text-align: center;
+      justify-content: center;
+      border: 1px solid #ffdd01;
+    }
+    #power_of_10:hover{
+      color: rgb(99, 99, 99);
+      background-color: #ffdd01;
+      border: 1px solid rgb(89, 89, 89);
+    }
+    #sect1{
+      text-align: justify;
+    }
+  
+  .text{
+    background-color: black;
+    opacity: 50%;
+    text-align: justify;
+  }
+  
+  #oceeanofdus{
+    position: relative;
+    text-align: center;
+    color: white;
+  }
+    #oceantxt{
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+  div.duskadumhover:hover{
+    background-color: #ffdd01;
+  }

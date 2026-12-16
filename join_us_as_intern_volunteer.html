@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <title>join_us_as_intern_volunteer-HCHW</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" type="text/css" href="index.css">
+    <link rel="stylesheet" type="text/css" href="Style.css">
+
+            <!-- Libraries Stylesheet -->
+            <link href="lib/animate/animate.min.css" rel="stylesheet">
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+            <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+        
+            <!--Jquery -->
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ==" crossorigin="anonymous"></script>
+        
+    <!-- CSS only -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha383col-md-3-0evHe/X+R7YkIZDRvuzKMRqM+OrBnVFBL6DOitfPri3col-md-3tjfHxaWutUpFmBp3col-md-3vmVor"
+        crossorigin="anonymous">
+    <!-- JavaScript Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/js/bootstrap.bundle.min.js"
+        integrity="sha383col-md-3-pprn3073KE6tl6bjs2QrFaJGz5/SUsLqktiwsUTF55Jfv3qYSDhgCecCxMW52nD2"
+        crossorigin="anonymous">
+        </script>
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.2.0/css/all.css"
+        integrity="sha384-hWVjflwFxL6sNzntih27bfxkr27PmbbK/iSvJ+a4+0owXq79v+lsFkW54bOGbiDQ" crossorigin="anonymous">
+
+    <script type="text/javascript">
+        document.addEventListener("DOMContentLoaded", function () {
+
+            window.addEventListener('scroll', function () {
+
+                if (window.scrollY > 200) {
+                    document.getElementById('navbar_top').classList.add('fixed-top');
+                    // add padding top to show content behind navbar
+                    navbar_height = document.querySelector('.navbar').offsetHeight;
+                    document.body.style.paddingTop = navbar_height + 'px';
+                } else {
+                    document.getElementById('navbar_top').classList.remove('fixed-top');
+                    // remove padding top from body
+                    document.body.style.paddingTop = '0';
+                }
+            });
+        });
+            // DOMContentLoaded  end
+    </script>
+
+    <style type="text/css">
+        .fixed-top {
+            top: -40px;
+            transform: translateY(40px);
+            transition: transform .3s;
+        }
+    </style>
+</head>
+
+<body>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js" integrity="sha512-Eak/29OTpb36LLo2r47IpVzPBLXnAMPAVypbSZiZ4Qkf8p/7S/XRG5xp7OKWPPYfJT6metI+IORkR5G8F900+g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="js/wow.min.js"></script> 
+        <script>
+            new WOW().init();
+        </script>
+
+    <!-- navigation bar -->
+    <section>
+        <nav id="navbar_top" class="navbar navbar-expand-lg bg-white">
+            <div class="container">
+                <a class="navbar-brand" href="index.html"><img src="accets/images/hchw old Logo.png" width="200px"
+                        height="50px" alt=""></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main_nav"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="main_nav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html"> Home </a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"> Who we are </a>
+                            <ul class="dropdown-menu dropdown-menu-right">
+                                <li><a class="dropdown-item" href="profile.html" > Profile </a></li>
+                                <li><a class="dropdown-item" href="board_members.html" > Board Members </a></li>
+                                <li><a class="dropdown-item" href="partners.html" > Partners </a></li>
+                                <li><a class="dropdown-item" href="historical_moments.html" > Golden Moments </a></li>
+                            </ul>
+                        </li>
+            
+                        <li class="nav-item dropdown">
+                            <a class="nav-link  dropdown-toggle" href="#" data-bs-toggle="dropdown"> What we do </a>
+                            <ul class="dropdown-menu dropdown-menu-right">
+                                <li><a class="dropdown-item" href="dmrschool.html" > DMR School</a></li>
+                                <li><a class="dropdown-item" href="mobile_clinic.html" > Mobile Clinic </a></li>
+                                <li><a class="dropdown-item" href="smart_centre.html" > Smart Centre </a></li>
+                                <li><a class="dropdown-item" href="udaan.html" > Udaan </a></li>
+                                <li><a class="dropdown-item" href="sahara.html" > Sahara </a></li>
+                                <li><a class="dropdown-item" href="rozgar.html" > Rozgar Konnect </a></li>
+
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"> Donate </a>
+                            <ul class="dropdown-menu dropdown-menu-right">
+                                <li><a class="dropdown-item" href="sponsor_a_child.html" > Sponsor a Child </a></li>
+                                <li><a class="dropdown-item" href="dus_ka_dum.html" > Dus ka Dum </a></li>
+                                <li><a class="dropdown-item" href="donate_news_paper.html" > Donate News Paper </a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="impact.html" > Impact </a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"> Events </a>
+                            <ul class="dropdown-menu dropdown-menu-right">
+                                <li><a class="dropdown-item" href="kerintalu_event.html">Kerintalu</a></li>
+                                <li><a class="dropdown-item" href="kites_event.html">Kites Day</a></li>
+                                <li><a class="dropdown-item" href="darpan_event.html">Darpan</a></li>
+                                <li><a class="dropdown-item" href="bachpan_uthsav_event.html">BachpanUtsav</a></li>
+                                <li><a class="dropdown-item" href="pratibhimb_event.html">Pratibhimb</a></li>
+                            </ul>
+                        </li>                         
+                        <div class="d-flex my-2 my-lg-0">
+                            <a href="shop.html" >
+                                <button class="btn btn-outline-danger my-2 my-sm-0" type="submit">SHOP → <i
+                                        class="fas fa-shopping-cart fa-lg fa-fw"></i>
+                                </button>
+                            </a>
+                        </div>
+                    </ul>
+                </div> <!-- navbar-collapse.// -->
+            </div> <!-- container-fluid.// -->
+        </nav>
+    </section>
+
+    <!-- home page -->
+    <section>
+        <div class="container-fluid">
+            <div class="row animated wow slideInUp  p-5">
+                <div class="col-12 text-center">
+                    <b><h1 class="display-1">Joun Us As Intern/ Volunteer</h1></b>
+                </div>
+            </div>
+            <div class="row animated wow slideInUp">
+                <div class="col-12">
+                    <img width="100%" src="accets/images/RaiseFundsForUs/volunteerymca.jpg" alt="danateimg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- volunteer | Intern Norms -->
+    <section>
+        <div class="container-fluid animated wow slideInUp">
+            <div class="row text-center p-5 blockquote">
+                <div class="col-12">
+                    <h1 style="color: rgb(40, 114, 252);">Volunteer | Intern Norms</h1>
+                    <p style="color: rgb(133, 2, 98);">
+                        Volunteers/Interns are expected to make a commitment and should be accountable to the organization.
+                        Hence they are expected to act in accordance with by the values and principles of our organization.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- volunteer | Internship Rules -->
+    <section>
+        <div class="container-fluid animated wow slideInUp" id="Norms" style="background-color: #2ca388;">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 col-md-10 col-sm-12">
+                    <ul class="blockquote text-light p-5">
+                        <li>Respect the Mission, Vision, Values and goals of HCHW</li>
+                        <li>Take all commitment to heart and perform all tasks to the best of your ability</li>
+                        <li>Volunteers/Interns are expected to act with integrity and respect with co-members and with whom they will be working</li>
+                        <li>Treat your fellow members and with whom you will be working with during the course of volunteering with kindness and without discrimination</li>
+                        <li>Please do not accept any valuable gifts or monetary resources</li>
+                        <li>Please do not give any gifts or lend any monetary resources to the communities and other stakeholders</li>
+                        <li>Be courteous, friendly and cooperative</li>
+                        <li>Offer constructive feedback about our organization</li>
+                        <li>Do not make any promise that you would be unable to deliver</li>
+                        <li>Be non-judgmental. Try to make them think and take their feedback/suggestions on relevant issues</li>
+                        <li>Be sensitive to the community beliefs/practices/traditions</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- for Internship -->
+    <section>
+        <div class="container-fluid">
+            <div class="row  animated wow slideInUp p-5">
+                <div class="col-12 text-center">
+                    <h1 class="display-1">Internship</h1>
+                </div>
+            </div>
+            <div class="row animated wow slideInUp p-5 justify-content-center" style="background-color: #D1EBE8;">
+                <div class="col-lg-10 col-md-8 col-sm-12">
+                    <div class="blockquote">
+                        <ul class="p-3">
+                            <li>Applicants are required to complete the application form and submit it</li>
+                            <li>After reviewing the application forms there will be an interview session conducted by the organization</li>
+                            <li>The volunteers are expected to join the group based on different projects depending on their area of interest</li>
+                            <li>Volunteer group will be mentored with necessary information and resources by full time HCHW employees or representatives working on the projects</li>
+                            <li>Volunteers are expected to take up tasks and accomplish those tasks within the time period being provided by their mentors</li>
+                            <li>Volunteers have to volunteer for a mandatory period of 120 hours</li>
+                            <li>If a volunteer is not able to continue volunteering for some reason he/she should inform the concerned mentor in writing with the reason</li>
+                            <li>Volunteers in HCHW are treated with integrity and respect during their course of volunteering</li>
+                            <li>The contributions of volunteers are consistently acknowledged with formal and informal recognitions</li>
+                            <li>HCHW provides certificates to volunteers who have been engaged actively for more than 120 hours</li>
+                            <li>HCHW will not provide certificates to volunteers who were not consistent and regular during their course of volunteering</li>
+                            <li>HCHW will not provide any stipend or remuneration to volunteers for any tasks being done during their course of volunteering</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="row animated wow slideInUp justify-content-center mt-5">
+                <div class="col-lg-6 col-md-6 col-sm-12">
+                    <table class="table table-striped table-inverse table-responsive">
+                        <thead class="thead-inverse">
+                            <tr class="blockquote text-center">
+                                <th>S.No</th>
+                                <th>Activities</th>
+                                <th></th>
+                            </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="blockquote">
+                                    <td scope="row" class="text-center blockquote"><b>1</b></td>
+                                    <td class="blockquote">Computer Education</td>
+                                    <td></td>
+                                </tr>
+                                <tr class="blockquote">
+                                    <td scope="row" class="text-center blockquote"><b>2</b></td>
+                                    <td class="blockquote">Historical Exposure of Hyderabad</td>
+                                    <td></td>
+                                </tr>
+                                <tr class="blockquote">
+                                    <td scope="row" class="text-center blockquote"><b>3</b></td>
+                                    <td class="blockquote">Picnic and outings</td>
+                                    <td></td>
+                                </tr>
+                                <tr class="blockquote">
+                                    <td scope="row" class="text-center blockquote"><b>4</b></td>
+                                    <td class="blockquote">General Knowledge</td>
+                                    <td></td>
+                                </tr>
+                                <tr class="blockquote">
+                                    <td scope="row" class="text-center blockquote"><b>5</b></td>
+                                    <td class="blockquote">Sports and Games</td>
+                                    <td></td>
+                                </tr>
+                                <tr class="blockquote">
+                                    <td scope="row" class="text-center blockquote"><b>6</b></td>
+                                    <td class="blockquote">Extra-Curricular Activities</td>
+                                    <td></td>
+                                </tr>
+                                <tr class="blockquote">
+                                    <td scope="row" class="text-center blockquote"><b>7</b></td>
+                                    <td class="blockquote">Painting of the School Walls</td>
+                                    <td></td>
+                                </tr>
+                                <tr class="blockquote">
+                                    <td scope="row" class="text-center blockquote"><b>8</b></td>
+                                    <td class="blockquote">Training of Teachers</td>
+                                    <td></td>
+                                </tr>
+                                <tr class="blockquote">
+                                    <td scope="row" class="text-center blockquote"><b>9</b></td>
+                                    <td class="blockquote">Software Maintenance for Mobile Clinic - MIS </td>
+                                    <td></td>
+                                </tr>
+                                <tr class="blockquote">
+                                    <td scope="row" class="text-center blockquote"><b>10</b></td>
+                                    <td class="blockquote">Content Writing for Monthly Newsletter</td>
+                                    <td></td>
+                                </tr>
+                                <tr class="blockquote">
+                                    <td scope="row" class="text-center blockquote"><b>11</b></td>
+                                    <td class="blockquote">Mobilization of deserving children for our school or identifying areas which needs our Mobile Clinic services</td>
+                                    <td></td>
+                                </tr>
+                                <tr class="blockquote">
+                                    <td scope="row" class="text-center blockquote"><b>12</b></td>
+                                    <td class="blockquote">Fundraising</td>
+                                    <td></td>
+                                </tr>
+                                <tr class="blockquote">
+                                    <td scope="row" class="text-center blockquote"><b>13</b></td>
+                                    <td class="blockquote">Collecting Relevant information regarding near future events for HCHW</td>
+                                    <td></td>
+                                </tr>
+                            </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="row animated wow slideInUp">
+                <div class=" text-center p-5 animated wow slideInUp">
+                    <h3>Intern Application Form</h3>
+                    <p><b class="text-danger">Note:</b> Please make sure you read the norms and the structure of the Internship before applying.</p>
+                </div>
+                <div class=" text-center animated wow slideInUp">
+                    <a name="" id="" class="btn" target="_blank" href="https://docs.google.com/forms/d/e/1FAIpQLScxUDxf376DEdTbaSnoKVy3e29DHSph7Rs84b19SPeXmOiScQ/viewform?usp=sf_link" role="button">
+                        <img width="100%" src="accets/images/Join_us_as_Intern_Volunteer/registernow.gif" alt="">
+                    </a>
+                </div>
+            </div>
+
+            <hr>
+
+            <!-- For Volunteer -->
+            <div class="row text-center p-5 animated wow slideInUp">
+                <div class="col-12">
+                    <h1 class="display-1">Volunteers</h1>
+                </div>
+            </div>
+            <div class="row animated wow slideInUp p-5 justify-content-center" style="background-color: #D1EBE8;">
+                <div class="col-lg-8 col-md-8 col-sm-12">
+                    <div class="blockquote">
+                        <ul>
+                            <li>Applicants are required to submit the following either by email or online: Resume, Application form, Reference letter from the college or university</li>
+                            <li>HCHW will review the following documents and will arrange a face to face interview</li>
+                            <li>If selected HCHW will issue an offer letter to the intern</li>
+                            <li>Time-frame of placement will be minimum period 4-6 weeks from Monday to Saturday (10 am-5pm)</li>
+                            <li>Intern applications for engagement of 3-6 months are also encouraged and welcomed</li>
+                            <li>Interns will be given a certificate upon completion of their internship project and at the end of the committed internship period</li>
+                            <li>HCHW will not provide any stipend or remuneration to interns</li>
+                            <li>Interns from out stations are expected to make their own travel and accommodation arrangements</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="row animated wow slideInUp justify-content-center mt-5">
+                <div class="col-lg-6 col-md-6 col-sm-12">
+                    <table class="table table-striped table-inverse table-responsive">
+                        <thead class="thead-inverse">
+                            <tr class="blockquote text-center">
+                                <th>S.No</th>
+                                <th>Activities</th>
+                                <th></th>
+                            </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="blockquote">
+                                    <td scope="row"><b>1</b></td>
+                                    <td>Computer Education Classes</td>
+                                    <td></td>
+                                </tr>
+                                <tr class="blockquote">
+                                    <td scope="row"><b>2</b></td>
+                                    <td>Undertaking Spoken English Courses</td>
+                                    <td></td>
+                                </tr>
+                                <tr class="blockquote">
+                                    <td scope="row"><b>3</b></td>
+                                    <td>Organizing Events</td>
+                                    <td></td>
+                                </tr>
+                                <tr class="blockquote">
+                                    <td scope="row"><b>4</b></td>
+                                    <td>Mobilizing Sponsors for Education Program</td>
+                                    <td></td>
+                                </tr>
+                                <tr class="blockquote">
+                                    <td scope="row"><b>5</b></td>
+                                    <td>Creating Awareness among schools and colleges</td>
+                                    <td></td>
+                                </tr>
+                                <tr class="blockquote">
+                                    <td scope="row"><b>6</b></td>
+                                    <td>Help the Program Coordinator for the daily checkup of people – Mobile Clinic</td>
+                                    <td></td>
+                                </tr>
+                                <tr class="blockquote">
+                                    <td scope="row"><b>7</b></td>
+                                    <td>Organizing health checkups for children in School</td>
+                                    <td></td>
+                                </tr>
+                                <tr class="blockquote">
+                                    <td scope="row"><b>8</b></td>
+                                    <td>Promoting basic hygiene awareness to children and their families</td>
+                                    <td></td>
+                                </tr>
+                                <tr class="blockquote">
+                                    <td scope="row"><b>9</b></td>
+                                    <td>Help in strategizing fund raising for various projects. </td>
+                                    <td></td>
+                                </tr>
+                            </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="row animated wow slideInUp">
+                <div class="text-center p-5">
+                    <h3>Volunteer Application Form</h3>
+                    <p><b class="text-danger">Note:</b> Please make sure you read the norms and the structure of the volunteer before applying.</p>
+                </div>
+                <div class="text-center">
+                    <a name="" id="volunteerform" class="btn" target="_blank" href="https://docs.google.com/forms/d/e/1FAIpQLScxUDxf376DEdTbaSnoKVy3e29DHSph7Rs84b19SPeXmOiScQ/viewform?usp=sf_link" role="button">
+                        <img width="100%" src="accets/images/Join_us_as_Intern_Volunteer/registernow.gif" alt="">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <!-- footer-->
+    <section>
+        <footer class="" id="top_footer" style="background-color: #003220;">
+            <div class="container" style="background-color: #003220;">
+                <div class="row" id="footer_menu">
+                    <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 p-3">
+                        <div class="text_footer text-light p-3">
+    
+                            <ul style="list-style: none;">
+                                <li>
+                                    <h4>Find Us at</h4>
+                                </li>
+                                <li> </li>
+                                <li>Hyderabad Council of Human Welfare</li>
+                                <li>#12-2-790/56</li>
+                                <li>Ayodhya Nagar Colony</li>
+                                <li>Mehdipatnam</li>
+                                <li>Hyderabad - 500028</li>
+                                <li>Telangana - INDIA</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 p-3">
+                        <div class="text_footer text-light p-3">
+    
+                            <ul style="list-style: none;">
+                                <li>
+                                    <h4>Quick Links</h4>
+                                </li>
+                                <li>
+                                     
+                                </li>
+                                <li>
+                                    <a class="text-decoration-none text-light"
+                                        href="contact.html">Contact Us</a> <br>
+                                </li>
+                                <li>
+                                    <a class="text-decoration-none text-light"
+                                        href="join_us_as_intern_volunteer.html">Career</a> <br>
+                                </li>
+                                <li>
+                                    <a class="text-decoration-none text-light" href="terms_conditions.html">Terms &
+                                        Conditions</a> <br>
+                                </li>
+                                <li>
+                                    <a class="text-decoration-none text-light" href="privacy_policy.html">Privacy Policy</a>
+                                </li>
+    
+                                <li>
+                                    <a class="text-decoration-none text-light" href="sponsor_a_child.html">Sponsor a
+                                        Child</a> <br>
+                                </li>
+                                <li>
+                                    <a target="_blank"
+                                        class="btn rounded-pill px-5 mt-3 text-decoration-none footer-donate-btn"
+                                        href="donate.html">Donate</a> <br>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 p-3">
+                        <div class="text_footer text-light p-3">
+    
+                            <ul style="list-style: none;">
+                                <li>
+                                    <h4>Contacts</h4>
+                                </li>
+                                <li> </li>
+                                <li>
+                                    Email Address :
+                                    <a class="text-decoration-none text-light" href="mailto:info@hchw.org">
+                                        info@hchw.org</a>
+                                </li>
+                                <li class="mt-3">
+                                    Mobile Number :
+                                    <a class="text-decoration-none text-light " href="tel:+918978984441"> +918978984441</a>
+                                </li>
+                                <li>
+                                    <a class="text-decoration-none text-light " href="tel:+918019088778"> +918019088778</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 p-3">
+                        <div class="text_footer text-light p-3">
+                            <div class="map_text">
+                                <h4>Map</h4>
+                                <h6> </h6>
+                            </div>
+                            <div class="google-map">
+                                <iframe frameborder="0" style="border: 0" width="100%"
+                                    src="https://www.google.com/maps/embed/v1/place?key=AIzaSyA0Dx_boXQiwvdz8sJHoYeZNVTdoWONYkU&amp;q=place_id:ChIJL_T7hhyXyzsR-730iOCU0Oc"
+                                    allowfullscreen="">
+                                </iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container-fluid p-3" style="background-color: #002416;">
+                <div class="" id="follow_footer">
+                    <div class="row justify-content-center">
+                        <div class="col-12 text-center text-light">
+                            <h1>Follow Us On</h1>
+                        </div>
+                        <div class="col-lg-4 col-md-6 col-sm-4 col-xs-12 text-center">
+                            <a target="_blank" href="https://www.instagram.com/hchworg"><img width="50px" class="m-1 p-1"
+                                    src="accets/images/instagram.png" alt="instagram"></a>
+                            <a target="_blank" href="https://www.facebook.com/profile.php?id=100086393353962"><img
+                                    width="50px" class="m-1 p-1" src="accets/images/facebook.png" alt="Facebook"></a>
+                            <a target="_blank" href="https://www.twitter.com/hchworg"><img width="50px" class="m-1 p-1"
+                                    src="accets/images/twitter.png" alt="Twitter"></a>
+                            <a target="_blank" href="https://www.youtube.com/channel/UCzJV61ZLWmTgltaqQ3CvvHA"><img
+                                    width="50px" class="m-1 p-1" src="accets/images/youtube.png" alt="fa-youtube"></a>
+                            <a target="_blank"
+                                href="https://www.linkedin.com/in/hyderabad-council-of-human-welfare-hchw-39b7b4252/"><img
+                                    width="50px" class="m-1 p-1" src="accets/images/linkedin.png" alt="LinkedIn"></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container-fluid" style="background-color: #001d16;">
+                <div class="row justify-content-center">
+                    <div class="col-6 p-3">
+                        <p class="text-center text-light">
+                            <i class="fas fa-copyright fa-lg fa-fw"></i> 2022 | HCHW - All Rights Reserved
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </section>
+
+
+
+</body>
+
+</html>

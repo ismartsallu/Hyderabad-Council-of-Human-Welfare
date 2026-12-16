@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <head>
+        <title>Profile-HCHW</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+        <link rel="stylesheet" type="text/css" href="index.css">
+        <link rel="stylesheet" type="text/css" href="Style.css">
+    
+                <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!--Jquery -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ==" crossorigin="anonymous"></script>
+
+        <!-- CSS only -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/css/bootstrap.min.css" rel="stylesheet"
+            integrity="sha383col-md-3-0evHe/X+R7YkIZDRvuzKMRqM+OrBnVFBL6DOitfPri3col-md-3tjfHxaWutUpFmBp3col-md-3vmVor"
+            crossorigin="anonymous">
+        <!-- JavaScript Bundle with Popper -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/js/bootstrap.bundle.min.js"
+            integrity="sha383col-md-3-pprn3073KE6tl6bjs2QrFaJGz5/SUsLqktiwsUTF55Jfv3qYSDhgCecCxMW52nD2"
+            crossorigin="anonymous">
+            </script>
+        <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.2.0/css/all.css"
+            integrity="sha384-hWVjflwFxL6sNzntih27bfxkr27PmbbK/iSvJ+a4+0owXq79v+lsFkW54bOGbiDQ" crossorigin="anonymous">
+    
+        <script type="text/javascript">
+            document.addEventListener("DOMContentLoaded", function () {
+    
+                window.addEventListener('scroll', function () {
+    
+                    if (window.scrollY > 200) {
+                        document.getElementById('navbar_top').classList.add('fixed-top');
+                        // add padding top to show content behind navbar
+                        navbar_height = document.querySelector('.navbar').offsetHeight;
+                        document.body.style.paddingTop = navbar_height + 'px';
+                    } else {
+                        document.getElementById('navbar_top').classList.remove('fixed-top');
+                        // remove padding top from body
+                        document.body.style.paddingTop = '0';
+                    }
+                });
+            });
+                // DOMContentLoaded  end
+        </script>
+    
+        <style type="text/css">
+            .fixed-top {
+                top: -40px;
+                transform: translateY(40px);
+                transition: transform .3s;
+            }
+        </style>
+    </head>
+</head>
+<body>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js" integrity="sha512-Eak/29OTpb36LLo2r47IpVzPBLXnAMPAVypbSZiZ4Qkf8p/7S/XRG5xp7OKWPPYfJT6metI+IORkR5G8F900+g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="js/wow.min.js"></script> 
+        <script>
+            new WOW().init();
+        </script>
+
+
+    <!-- navigation bar -->
+    <section>
+        <nav id="navbar_top" class="navbar navbar-expand-lg bg-white">
+            <div class="container">
+                <a class="navbar-brand" href="index.html"><img src="accets/images/hchw old Logo.png" width="200px"
+                        height="50px" alt=""></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main_nav"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="main_nav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html"> Home </a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"> Who we are </a>
+                            <ul class="dropdown-menu dropdown-menu-right">
+                                <li><a class="dropdown-item" href="profile.html" > Profile </a></li>
+                                <li><a class="dropdown-item" href="board_members.html" > Board Members </a></li>
+                                <li><a class="dropdown-item" href="partners.html" > Partners </a></li>
+                                <li><a class="dropdown-item" href="historical_moments.html" > Golden Moments </a></li>
+                            </ul>
+                        </li>
+            
+                        <li class="nav-item dropdown">
+                            <a class="nav-link  dropdown-toggle" href="#" data-bs-toggle="dropdown"> What we do </a>
+                            <ul class="dropdown-menu dropdown-menu-right">
+                                <li><a class="dropdown-item" href="dmrschool.html" > DMR School</a></li>
+                                <li><a class="dropdown-item" href="mobile_clinic.html" > Mobile Clinic </a></li>
+                                <li><a class="dropdown-item" href="smart_centre.html" > Smart Centre </a></li>
+                                <li><a class="dropdown-item" href="udaan.html" > Udaan </a></li>
+                                <li><a class="dropdown-item" href="sahara.html" > Sahara </a></li>
+                                <li><a class="dropdown-item" href="rozgar.html" > Rozgar Konnect </a></li>
+
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"> Donate </a>
+                            <ul class="dropdown-menu dropdown-menu-right">
+                                <li><a class="dropdown-item" href="sponsor_a_child.html" > Sponsor a Child </a></li>
+                                <li><a class="dropdown-item" href="dus_ka_dum.html" > Dus ka Dum </a></li>
+                                <li><a class="dropdown-item" href="donate_news_paper.html" > Donate News Paper </a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="impact.html" > Impact </a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"> Events </a>
+                            <ul class="dropdown-menu dropdown-menu-right">
+                                <li><a class="dropdown-item" href="kerintalu_event.html">Kerintalu</a></li>
+                                <li><a class="dropdown-item" href="kites_event.html">Kites Day</a></li>
+                                <li><a class="dropdown-item" href="darpan_event.html">Darpan</a></li>
+                                <li><a class="dropdown-item" href="bachpan_uthsav_event.html">BachpanUtsav</a></li>
+                                <li><a class="dropdown-item" href="pratibhimb_event.html">Pratibhimb</a></li>
+                            </ul>
+                        </li> 
+                         <div class="d-flex my-2 my-lg-0">
+                            <a href="shop.html" >
+                                <button class="btn btn-outline-danger my-2 my-sm-0" type="submit">SHOP → <i
+                                        class="fas fa-shopping-cart fa-lg fa-fw"></i>
+                                </button>
+                            </a>
+                        </div>
+                    </ul>
+                </div> <!-- navbar-collapse.// -->
+            </div> <!-- container-fluid.// -->
+        </nav>
+    </section>
+
+
+
+    <section>
+        <div class="container-fluid animated wow slideInUp">
+            <div id="profileslider" class="carousel slide" data-bs-ride="carousel">
+                <ol class="carousel-indicators">
+                    <li data-bs-target="#profileslider" data-bs-slide-to="0" class="active" aria-current="true" aria-label="First slide"></li>
+                    <li data-bs-target="#profileslider" data-bs-slide-to="1" aria-label="Second slide"></li>
+                    <li data-bs-target="#profileslider" data-bs-slide-to="2" aria-label="Third slide"></li>
+                    <li data-bs-target="#profileslider" data-bs-slide-to="3" aria-label="Fourth slide"></li>
+                    <li data-bs-target="#profileslider" data-bs-slide-to="4" aria-label="Fifth slide"></li>
+                    <li data-bs-target="#profileslider" data-bs-slide-to="5" aria-label="Fifth slide"></li>
+                    <li data-bs-target="#profileslider" data-bs-slide-to="6" aria-label="Fifth slide"></li>
+                </ol>
+                <div class="carousel-inner" role="listbox">
+                    <div class="carousel-item active">
+                        <img width="100%" height="auto" src="accets/images/Globe-Pottery.jpg" class=" d-block" alt="First slide">
+                    </div>
+                    <div class="carousel-item">
+                        <img width="100%" height="auto" src="accets/images/who_we_are/Profile/Home_slider/slide 11.jpg" class=" d-block" alt="Second slide">
+                    </div>
+                    <div class="carousel-item">
+                        <img width="100%" height="auto" src="accets/images/who_we_are/Profile/Home_slider/home_slider 1.jpg" alt="First slide">
+                    </div>
+                    <div class="carousel-item">
+                        <img width="100%" height="auto" src="accets/images/who_we_are/Profile/Home_slider/home_slider 2.jpg" alt="Second slide">
+                    </div>
+                    <div class="carousel-item">
+                        <img width="100%" height="auto" src="accets/images/who_we_are/Profile/Home_slider/home_slider 3.jpg" alt="Third slide">
+                    </div>
+                    <div class="carousel-item">
+                        <img width="100%" height="auto" src="accets/images/who_we_are/Profile/Home_slider/home_slider 4.jpg" alt="First slide">
+                    </div>
+                    <div class="carousel-item">
+                        <img width="100%" height="auto" src="accets/images/who_we_are/Profile/Home_slider/home_slider 5.jpg" alt="Second slide">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#profileslider" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#profileslider" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </section>
+    
+
+
+    <!-- Vision | Mission | Values | Objective -->
+    <section>
+        <!-- <div class="container-fluid">
+            <div class="row text-center p-5">
+                <h1>Vision | Mission | Values</h1>
+            </div>
+            <div class="row">
+                <div class="col text-light" style="background-image: url('accets/images/who_we_are/Profile/VMO/vision.jpg'); width: 100%; height: 400px; background-size: cover;">
+                    <p class="mt-5"><h1 class="text-center">Vision</h1></p>
+                    <p class="display-5 p-5">We envision a society where every individual has equal opportunities, free from all forms of discrimination, strengthening their inherent capacities to live a dignified life.</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col text-light" style="background-image: url('accets/images/who_we_are/Profile/VMO/Mission.jpg'); width: 100%; height: 640px; background-size: cover; background-repeat: no-repeat; background-position: center;">
+                    <p><h1 class="text-center mt-5">Mission</h1></p>
+                    <p class="display-5 p-5">- To evolve and implement effective models of sustainable development based upon the needs and demands of the target group involving their active participation. <br>
+
+                        - To secure a safe childhood for every child in society that upholds and values the rights and the dignity of every child. <br>
+
+                        - To promote HCHW as a transparent, multi-disciplinary non-profit organization offering quality services with utmost dignity and care <br>
+                    </p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col m-0 p-0">
+                    <img width="100%" height="auto" src="accets/images/who_we_are/Profile/VMO/Strength.jpg" alt="">
+                </div>
+            </div>
+        </div> -->
+        <div class="container">
+            <div class="row">
+
+                <div class="col-lg-12 col-md-12 col-sm-12 p-5">
+                    <div class="title text-center">
+                        <h1 class="">Vision | Mission | Values | Objective</h1>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12 p-3 animated wow zoomIn">
+                    <img width="100%" height="auto" src="accets/images/who_we_are/Profile/VMO/1 Vision Mission Values 44 X33 (WxH)inch.jpg" alt="">
+                </div>
+
+                <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12 p-3 animated wow zoomIn">
+                    <img width="100%" height="auto" src="accets/images/who_we_are/Profile/VMO/Objective.jpg" alt="">                
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Appeal -->
+<section>
+    <div class="container">
+        <div class="row p-5">
+            <div class="col-12">
+                <h1 class="text-center display-2">Appeal</h1>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12 p-3 animated wow animate__fadeInUpBig">
+                <img width="100%" src="accets/images/Index/red scroll.jpg" alt="">
+            </div>
+            <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12 p-3 animated wow animate__fadeInUpBig">
+                <div class="card-img img-thumbnail shadow-lg">
+                    <img width="100%" src="accets/images/Index/donatenow.jpg" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+    <!-- Our Projects -->
+    <section>
+        <div class="container-fluid">
+            <div class="row">
+
+                <div class="col-12 p-5">
+                    <div class="title text-center">
+                        <h1 class="display-1">Core Issues</h1>
+                    </div>
+                </div>
+
+                <div class="col-lg-12 col-md-12 col-sm-12 p-3 animated wow animate__flash">
+                    <img width="100%" height="auto" src="accets/images/who_we_are/Profile/OurProjects/projects.jpg" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Reaching The Unreached -->
+    <section>
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-12 p-5">
+                    <div class="title text-center">
+                        <h1 class="display-1">Reaching The Unreached</h1>
+                    </div>
+                </div>
+                <div class="col-lg-12 col-md-12 col-sm-12 p-3 amimated wow jackInTheBox">
+                    <img width="100%" height="auto" src="accets/images/who_we_are/Profile/ReachingTheUnReach/3 Focus Group 44X33 (WxH) inch.jpg" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <section>
+        <div class="container">
+            <div class="row justify-content-center" >
+                <div class="col-12 p-5">
+                    <div class="title text-center">
+                        <h1 class="display-1">HCHW</h1>
+                    </div>
+                </div>
+                <div class="col-lg-8 col-md-8 col-sm-12 col-xs-12 p-3">
+                    <div class="card">
+                        <img class="card-img-top animated wow rollIn" src="accets/images/who_we_are/Profile/Hchw Profile/1.JPG" alt="Title">
+                        <div class="card-body">
+                            <h4 class="card-title text-center">HCHW Profile</h4>
+                            <ul class="blockquote">
+                                <li>
+                                    HCHW is a registered secular non-profit organization dedicated to the cause of poor and downtrodden. Established on 2nd October,1990 by Dr Mohammed Rafiuddin (a young qualified and trained Social Work Professional) to support children deprived of education and the joys of childhood, HCHW has evolved into a vibrant organization that addresses a wide range of issues which including child rights, protection, education, health, HIV/AIDS, Skill building, livelihoods and so on.
+                                </li>
+                                <li>
+                                    The organization operates across the state of Telangana through it's wide network
+                                </li>
+                                <li>
+                                    HCHW attempts at empowering individuals, families and communities by building their resilience to cope with their situations and live a dignified life enjoying their rights and entitlements
+                                </li>
+                                <li>
+                                    We work with neglected children (living on streets and in other difficult circumstances) and marginalized urban and rural populations
+                                </li>
+                                <li>
+                                    HCHW evolves and implements innovative projects based upon the needs and priorities of the communities with whom we work
+                                </li>
+                                <li>
+                                    All our projects are designed to sustainably improve the situation of people in crisis as well as to attack the root causes of their crisis
+                                </li>
+                                <li>
+                                    Renowned national and international organizations including Novib, WERELDKINDEREN, Child Rights and You (CRY), International Labour organization (ILO), International organization for migration (IOM), Family health International (FHI), Clinton Foundation, UNICEF and many others along with the local government have partnered to support its various initiatives
+                                </li>
+                                <li>
+                                    We have reached out to more than 1,27,772 children on streets and in other difficult circumferences as on 31 March 2018
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- footer-->
+    <section>
+        <footer class="" id="top_footer" style="background-color: #003220;">
+            <div class="container" style="background-color: #003220;">
+                <div class="row" id="footer_menu">
+                    <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 p-3">
+                        <div class="text_footer text-light p-3">
+    
+                            <ul style="list-style: none;">
+                                <li>
+                                    <h4>Find Us at</h4>
+                                </li>
+                                <li> </li>
+                                <li>Hyderabad Council of Human Welfare</li>
+                                <li>#12-2-790/56</li>
+                                <li>Ayodhya Nagar Colony</li>
+                                <li>Mehdipatnam</li>
+                                <li>Hyderabad - 500028</li>
+                                <li>Telangana - INDIA</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 p-3">
+                        <div class="text_footer text-light p-3">
+    
+                            <ul style="list-style: none;">
+                                <li>
+                                    <h4>Quick Links</h4>
+                                </li>
+                                <li>
+                                     
+                                </li>
+                                <li>
+                                    <a class="text-decoration-none text-light"
+                                        href="contact.html">Contact Us</a> <br>
+                                </li>
+                                <li>
+                                    <a class="text-decoration-none text-light"
+                                        href="join_us_as_intern_volunteer.html">Career</a> <br>
+                                </li>
+                                <li>
+                                    <a class="text-decoration-none text-light" href="terms_conditions.html">Terms &
+                                        Conditions</a> <br>
+                                </li>
+                                <li>
+                                    <a class="text-decoration-none text-light" href="privacy_policy.html">Privacy Policy</a>
+                                </li>
+    
+                                <li>
+                                    <a class="text-decoration-none text-light" href="sponsor_a_child.html">Sponsor a
+                                        Child</a> <br>
+                                </li>
+                                <li>
+                                    <a target="_blank"
+                                        class="btn rounded-pill px-5 mt-3 text-decoration-none footer-donate-btn"
+                                        href="donate.html">Donate</a> <br>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 p-3">
+                        <div class="text_footer text-light p-3">
+    
+                            <ul style="list-style: none;">
+                                <li>
+                                    <h4>Contacts</h4>
+                                </li>
+                                <li> </li>
+                                <li>
+                                    Email Address :
+                                    <a class="text-decoration-none text-light" href="mailto:info@hchw.org">
+                                        info@hchw.org</a>
+                                </li>
+                                <li class="mt-3">
+                                    Mobile Number :
+                                    <a class="text-decoration-none text-light " href="tel:+918978984441"> +918978984441</a>
+                                </li>
+                                <li>
+                                    <a class="text-decoration-none text-light " href="tel:+918019088778"> +918019088778</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 p-3">
+                        <div class="text_footer text-light p-3">
+                            <div class="map_text">
+                                <h4>Map</h4>
+                                <h6> </h6>
+                            </div>
+                            <div class="google-map">
+                                <iframe frameborder="0" style="border: 0" width="100%"
+                                    src="https://www.google.com/maps/embed/v1/place?key=AIzaSyA0Dx_boXQiwvdz8sJHoYeZNVTdoWONYkU&amp;q=place_id:ChIJL_T7hhyXyzsR-730iOCU0Oc"
+                                    allowfullscreen="">
+                                </iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container-fluid p-3" style="background-color: #002416;">
+                <div class="" id="follow_footer">
+                    <div class="row justify-content-center">
+                        <div class="col-12 text-center text-light">
+                            <h1>Follow Us On</h1>
+                        </div>
+                        <div class="col-lg-4 col-md-6 col-sm-4 col-xs-12 text-center">
+                            <a target="_blank" href="https://www.instagram.com/hchworg"><img width="50px" class="m-1 p-1"
+                                    src="accets/images/instagram.png" alt="instagram"></a>
+                            <a target="_blank" href="https://www.facebook.com/profile.php?id=100086393353962"><img
+                                    width="50px" class="m-1 p-1" src="accets/images/facebook.png" alt="Facebook"></a>
+                            <a target="_blank" href="https://www.twitter.com/hchworg"><img width="50px" class="m-1 p-1"
+                                    src="accets/images/twitter.png" alt="Twitter"></a>
+                            <a target="_blank" href="https://www.youtube.com/channel/UCzJV61ZLWmTgltaqQ3CvvHA"><img
+                                    width="50px" class="m-1 p-1" src="accets/images/youtube.png" alt="fa-youtube"></a>
+                            <a target="_blank"
+                                href="https://www.linkedin.com/in/hyderabad-council-of-human-welfare-hchw-39b7b4252/"><img
+                                    width="50px" class="m-1 p-1" src="accets/images/linkedin.png" alt="LinkedIn"></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container-fluid" style="background-color: #001d16;">
+                <div class="row justify-content-center">
+                    <div class="col-6 p-3">
+                        <p class="text-center text-light">
+                            <i class="fas fa-copyright fa-lg fa-fw"></i> 2022 | HCHW - All Rights Reserved
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </section>
+    
+</body>
+</html>

@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>SMART CENTRE - HCHW</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+        <link rel="stylesheet" type="text/css" href="Style.css">
+        <link rel="stylesheet" type="text/css" href="smart_centre.css">
+
+      
+        <!-- Libraries Stylesheet -->
+        <link href="lib/animate/animate.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+        <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    
+        <!--Jquery -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ==" crossorigin="anonymous"></script>
+    
+    
+    
+        <!-- CSS only -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/css/bootstrap.min.css" rel="stylesheet"
+            integrity="sha383col-md-3-0evHe/X+R7YkIZDRvuzKMRqM+OrBnVFBL6DOitfPri3col-md-3tjfHxaWutUpFmBp3col-md-3vmVor"
+            crossorigin="anonymous">
+        <!-- JavaScript Bundle with Popper -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/js/bootstrap.bundle.min.js"
+            integrity="sha383col-md-3-pprn3073KE6tl6bjs2QrFaJGz5/SUsLqktiwsUTF55Jfv3qYSDhgCecCxMW52nD2"
+            crossorigin="anonymous">
+            </script>
+        <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.2.0/css/all.css"
+            integrity="sha384-hWVjflwFxL6sNzntih27bfxkr27PmbbK/iSvJ+a4+0owXq79v+lsFkW54bOGbiDQ" crossorigin="anonymous">
+    
+            <script type="text/javascript">
+                document.addEventListener("DOMContentLoaded", function(){
+                    
+                    window.addEventListener('scroll', function() {
+                       
+                        if (window.scrollY > 200) {
+                            document.getElementById('navbar_top').classList.add('fixed-top');
+                            // add padding top to show content behind navbar
+                            navbar_height = document.querySelector('.navbar').offsetHeight;
+                            document.body.style.paddingTop = navbar_height + 'px';
+                        } else {
+                             document.getElementById('navbar_top').classList.remove('fixed-top');
+                             // remove padding top from body
+                            document.body.style.paddingTop = '0';
+                        } 
+                    });
+                }); 
+                // DOMContentLoaded  end
+            </script>
+            
+            <style type="text/css">
+                .fixed-top {
+                    top: -40px;
+                    transform: translateY(40px);
+                    transition: transform .3s;
+                }
+            
+            </style>
+    </head>
+    
+    <body>
+    
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js" integrity="sha512-Eak/29OTpb36LLo2r47IpVzPBLXnAMPAVypbSZiZ4Qkf8p/7S/XRG5xp7OKWPPYfJT6metI+IORkR5G8F900+g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="js/wow.min.js"></script> 
+        <script>
+            new WOW().init();
+        </script>
+
+
+        <!-- navigation bar -->
+    <section>
+        <nav id="navbar_top" class="navbar navbar-expand-lg bg-white">
+            <div class="container">
+                <a class="navbar-brand" href="index.html"><img src="accets/images/hchw old Logo.png" width="200px"
+                        height="50px" alt=""></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main_nav"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="main_nav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html"> Home </a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"> Who we are </a>
+                            <ul class="dropdown-menu dropdown-menu-right">
+                                <li><a class="dropdown-item" href="profile.html" > Profile </a></li>
+                                <li><a class="dropdown-item" href="board_members.html" > Board Members </a></li>
+                                <li><a class="dropdown-item" href="partners.html" > Partners </a></li>
+                                <li><a class="dropdown-item" href="historical_moments.html" > Golden Moments </a></li>
+                            </ul>
+                        </li>
+            
+                        <li class="nav-item dropdown">
+                            <a class="nav-link  dropdown-toggle" href="#" data-bs-toggle="dropdown"> What we do </a>
+                            <ul class="dropdown-menu dropdown-menu-right">
+                                <li><a class="dropdown-item" href="dmrschool.html" > DMR School</a></li>
+                                <li><a class="dropdown-item" href="mobile_clinic.html" > Mobile Clinic </a></li>
+                                <li><a class="dropdown-item" href="smart_centre.html" > Smart Centre </a></li>
+                                <li><a class="dropdown-item" href="udaan.html" > Udaan </a></li>
+                                <li><a class="dropdown-item" href="sahara.html" > Sahara </a></li>
+                                <li><a class="dropdown-item" href="rozgar.html" > Rozgar Konnect </a></li>
+
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"> Donate </a>
+                            <ul class="dropdown-menu dropdown-menu-right">
+                                <li><a class="dropdown-item" href="sponsor_a_child.html" > Sponsor a Child </a></li>
+                                <li><a class="dropdown-item" href="dus_ka_dum.html" > Dus ka Dum </a></li>
+                                <li><a class="dropdown-item" href="donate_news_paper.html" > Donate News Paper </a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="impact.html" > Impact </a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"> Events </a>
+                            <ul class="dropdown-menu dropdown-menu-right">
+                                <li><a class="dropdown-item" href="kerintalu_event.html">Kerintalu</a></li>
+                                <li><a class="dropdown-item" href="kites_event.html">Kites Day</a></li>
+                                <li><a class="dropdown-item" href="darpan_event.html">Darpan</a></li>
+                                <li><a class="dropdown-item" href="bachpan_uthsav_event.html">BachpanUtsav</a></li>
+                                <li><a class="dropdown-item" href="pratibhimb_event.html">Pratibhimb</a></li>
+                            </ul>
+                        </li> 
+                        <div class="d-flex my-2 my-lg-0">
+                            <a href="shop.html" >
+                                <button class="btn btn-outline-danger my-2 my-sm-0" type="submit">SHOP → <i
+                                        class="fas fa-shopping-cart fa-lg fa-fw"></i>
+                                </button>
+                            </a>
+                        </div>
+                    </ul>
+                </div> <!-- navbar-collapse.// -->
+            </div> <!-- container-fluid.// -->
+        </nav>
+    </section>
+
+
+
+
+          <!-- Home Slider Carousel -->
+    <section>
+        <div class="container-fluid m-0 p-0 animated wow slideInUp" id="box">
+            <div id="dmr_home_img" class="carousel slide" data-bs-ride="carousel">
+                <ol class="carousel-indicators">
+                    <li data-bs-target="#dmr_home_img" data-bs-slide-to="0" class="active" aria-current="true" aria-label="First slide"></li>
+                    <li data-bs-target="#dmr_home_img" data-bs-slide-to="1" aria-label="Second slide"></li>
+                    <li data-bs-target="#dmr_home_img" data-bs-slide-to="2" aria-label="Third slide"></li>
+                    <li data-bs-target="#dmr_home_img" data-bs-slide-to="3" aria-label="Fourth slide"></li>
+                    <li data-bs-target="#dmr_home_img" data-bs-slide-to="4" aria-label="Fifth slide"></li>
+                    <li data-bs-target="#dmr_home_img" data-bs-slide-to="5" aria-label="Sixth slide"></li>
+                    <li data-bs-target="#dmr_home_img" data-bs-slide-to="6" aria-label="Seventh slide"></li>
+                </ol>
+                <div class="carousel-inner" role="listbox">
+                    <div class="carousel-item active">
+                        <img src="accets/images/smart_centre/Home Slide/Smart 1.jpg" class="w-100 d-block"
+                            alt="First slide">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="accets/images/smart_centre/Home Slide/smart 2.jpg" class="w-100 d-block"
+                            alt="First slide">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="accets/images/smart_centre/Home Slide/smart 3.jpg" class="w-100 d-block"
+                            alt="Second slide">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="accets/images/smart_centre/Home Slide//smart 4.jpg" class="w-100 d-block"
+                            alt="Third slide">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="accets/images/smart_centre/Home Slide/smart 5.jpg" class="w-100 d-block"
+                            alt="Third slide">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="accets/images/smart_centre/Home Slide/smart 6.jpg" class="w-100 d-block"
+                            alt="Third slide">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="accets/images/smart_centre/Home Slide/smart 7.jpg" class="w-100 d-block"
+                            alt="Third slide">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#dmr_home_img" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#dmr_home_img" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery | Success Story | Annual Reports -->
+    <section>
+        <div class="container wrapper animated wow slideInUp" >
+            <div class="row p-5">
+                <div class="col-lg-6 col-md-4 col-sm-12 col-xs-12 p-3 text-center">
+                    <div class="neons">
+                    <a  href="sahara_gallery.html">Gallery</a>
+                </div>
+            </div>
+                <div class="col-lg-6 col-md-4 col-sm-12 col-xs-12 p-3 text-center">
+                    <div class="neons">
+                    <a  href="smart_centre_success_story.html">Success Story</a>
+                </div>
+            </div>
+                <!-- <div class="col text-center">
+                    <div class="neons">
+                        <a  href="smartCentreAnnualReport.html">Annual Reports</a>
+                    </div>
+                </div> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Smart Centre -->
+    <section>
+        <div class="container-fluid animated wow slideInUp">
+            <div class="row p-5">
+                <div class="col-12">
+                    <h1 class="text-center display-1">SMART CENTRE</h1>
+                </div>
+            </div>
+            <div class="row p-5 animated wow slideInUp">
+                <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12 m-0 p-0">
+                    <img width="100%" height="100%" src="accets/images/smart_centre/About/smart 3.jpg" alt="">
+                </div>
+                <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12 text-light p-5 bg-danger">
+                    <h3> Skill Building</h3>
+                    <p class="">
+                        HCHW SMART Centre is a training institute started in the year 2016 and supported by Tech Mahindra Foundation. 
+                        In order to bring a change in living standards of poor, marginalized and vulnerable families we impart livelihood 
+                        oriented vocational skills to their adolescents/youth with special focus on women/girls.
+                        We are running a Smart Centre providing vocational training and placement opportunities to adolescent boys & girls in IT/ITES, & Tally domains.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision | Mission | Goal | Objective -->
+    <section>
+        <div class="container animated wow slideInUp">
+            <div class="row p-5">
+                <div class="col text-center">
+                    <h1 class="display-1">Goal | Objective</h1>
+                </div>
+            </div>
+            <div class="row justify-content-center animated wow slideInUp">
+                <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 p-3">
+                  <div class="card shadow smartvmgo">
+                    <img class="card-img-top h-100" width="400px" src="accets/images/smart_centre/Vision Mission Goal Objective/Goal.jpg" alt="Title">
+                    <div class="card-body text-center">
+                        <h4 class="card-title ">GOALS</h4>
+                        <p class="card-text">
+                            Bringing change in living standards of poor, marginalized and vulnerable families by imparting livelihood oriented vocational skills to their adolescents/youth with special focus upon women/girls.
+                        </p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-8 col-md-8 col-sm-12 col-xs-12 p-3">
+                    <div class="card shadow h-100 smartvmgo">
+                        <div class="row h-100">
+                            <div class="col-md-4">
+                                <img class="card-img-top" height="100%" src="accets/images/smart_centre/Vision Mission Goal Objective/Objectives.jpg" alt="Title">
+                            </div>
+                            <div class="col-md-8 ">
+                                <div class="card-body p-5">
+                                    <h4 class="card-title">OBJECTIVE</h4>
+                                    <p class="card-text">
+                                        1. To identify and enroll adolescent/youth (boys and girls) who have discontinued their education after completing their Xth standard <br>
+                                        2. To impart basic Computer education to all the trainees and ensure they successfully complete the course <br>
+                                        3. To educate basic communication (including spoken English) and life skills along with work ethics to the trainees <br>
+                                        4. To coordinate/liaison with relevant industries for accessing job/employment opportunities for the successful trainees <br>
+                                        5. To create/enhance among trainees their level of awareness and sensitivity towards social issues concerning their well being and security
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- courses offering -->
+    <section>
+        <div class="container animated wow slideInUp">
+            <div class="row text-center p-5">
+                <div class="col-12">
+                    <h1 class="display-1">Courses Available</h1>
+                </div>
+            </div>
+            <div class="row animated wow slideInUp">
+                <div class="col-12">
+                    <img width="100%" src="accets/images/smart_centre/courses/courses banner.jpg" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Meet Our Team -->
+    <section>
+        <div class="container animated wow slideInUp">
+            <div class="row p-5" id="heading_background">
+                <div class="col-12">
+                    <h1 class="display-1 text-center">Meet Our Team</h1>
+                </div>
+            </div>
+
+            <div class="row justify-content-center animated wow slideInUp">
+                <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 p-3">
+                    <div class="card shadow mb-3 smartvmgo" style="max-width: 540px;">
+                        <div class="row g-0">
+                          <div class="col-md-4">
+                            <img width="100%" src="accets/images/smart_centre/Meat Our Team/Ghouse Center Manager.png" class="img-fluid rounded-start" alt="...">
+                          </div>
+                          <div class="col-md-8">
+                            <div class="card-body">
+                              <h5 class="card-title">Mohd Ghouse Pasha | MCA</h5>
+                              <p class="card-text">Center Manager</p>
+                              <p class="card-text"><small class="text-muted">11 Years of experience</small></p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 p-3">
+                    <div class="card shadow mb-3 smartvmgo" style="max-width: 540px;">
+                        <div class="row g-0">
+                          <div class="col-md-4">
+                            <img width="100%" src="accets/images/smart_centre/Meat Our Team/Sunil Placement Officer.jpg" class="img-fluid rounded-start" alt="...">
+                          </div>
+                          <div class="col-md-8">
+                            <div class="card-body">
+                              <h5 class="card-title">BASAHAPALLI SUNIL KUMAR | MBA-Hr</h5>
+                              <p class="card-text">PLACEMENT CO-ORDINATOR</p>
+                              <p class="card-text"><small class="text-muted">5 Years of experience</small></p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 p-3">
+                    <div class="card shadow mb-3 smartvmgo" style="max-width: 540px;">
+                        <div class="row g-0">
+                          <div class="col-md-4">
+                            <img width="100%" src="accets/images/smart_centre/Meat Our Team/Dayanand Tally trainer.png" class="img-fluid rounded-start" alt="...">
+                          </div>
+                          <div class="col-md-8">
+                            <div class="card-body">
+                              <h5 class="card-title">Devaruppala Dayanand | B.Com</h5>
+                              <p class="card-text">Tally Trainer</p>
+                              <p class="card-text"><small class="text-muted">15 Years of experience</small></p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 p-3">
+                    <div class="card shadow mb-3 smartvmgo" style="max-width: 540px;">
+                        <div class="row g-0">
+                          <div class="col-md-4">
+                            <img width="100%" src="accets/images/smart_centre/Meat Our Team/Vigneshwar Chary IT Trainer.png" class="img-fluid rounded-start" alt="...">
+                          </div>
+                          <div class="col-md-8">
+                            <div class="card-body">
+                              <h5 class="card-title">M.Vigneshwar Chary | B.Sc</h5>
+                              <p class="card-text">IT Trainer</p>
+                              <p class="card-text"><small class="text-muted">2 Years of experience</small></p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 p-3">
+                    <div class="card shadow mb-3 smartvmgo" style="max-width: 540px;">
+                        <div class="row g-0">
+                          <div class="col-md-4">
+                            <img width="100%" src="accets/images/smart_centre/Meat Our Team/Pradeep English Trainer.png" class="img-fluid rounded-start" alt="...">
+                          </div>
+                          <div class="col-md-8">
+                            <div class="card-body">
+                              <h5 class="card-title">TARE PRADEEP KUMAR | MA</h5>
+                              <p class="card-text">English-Cum Soft Skills Trainer</p>
+                              <p class="card-text"><small class="text-muted">5 years of experience</small></p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                </div>
+                
+                <div class="col col-lg-4 col-md-4 col-sm-12 col-xs-12 p-3">
+                    <div class="card shadow mb-3 smartvmgo" style="max-width: 540px;">
+                        <div class="row g-0">
+                          <div class="col-md-4">
+                            <img width="100%" src="accets/images/smart_centre/Meat Our Team/Azhar Baig Moblizer.jpg" class="img-fluid rounded-start" alt="...">
+                          </div>
+                          <div class="col-md-8">
+                            <div class="card-body">
+                              <h5 class="card-title">Mirza Azhar ulla Baig | Bcom</h5>
+                              <p class="card-text">Mobilizer Co Ordinator</p>
+                              <p class="card-text"><small class="text-muted">1 Years of experience</small></p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                </div>
+
+                <div class="col col-lg-4 col-md-4 col-sm-12 col-xs-12 p-3">
+                    <div class="card shadow mb-3 smartvmgo" style="max-width: 540px;">
+                        <div class="row g-0">
+                          <div class="col-md-4">
+                            <img width="100%" src="accets/images/smart_centre/Meat Our Team/Prabhavathi Admin.png" class="img-fluid rounded-start" alt="...">
+                          </div>
+                          <div class="col-md-8">
+                            <div class="card-body">
+                              <h5 class="card-title">M Prabhavathi | Inter</h5>
+                              <p class="card-text">Office Assistance</p>
+                              <p class="card-text"><small class="text-muted">1 Years of experience</small></p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Activities -->
+    <section>
+        <div class="container-fluid animated wow slideInUp">
+            <div class="row p-5 text-center">
+                <h1 class="display-1">Smart Centre Activities!</h1>
+            </div>
+            <div class="container animated wow slideInUp">
+                <div class="row">
+                    <div class="col-lg-4 col-md-4 col-sm-4 col-xs-12 p-3 animated wow zoomIn" data-wow-delay="1s">
+                        <div class="card">
+                            <img class="card-img-top img-thumbnail" src="accets/images/smart_centre/Activities/Activity (1).jpg" alt="Title">
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-4 col-sm-4 col-xs-12 p-3 animated wow zoomIn" data-wow-delay="1s">
+                        <div class="card">
+                            <img class="card-img-top img-thumbnail" src="accets/images/smart_centre/Activities/Activity (2).jpg" alt="Title">
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-4 col-sm-4 col-xs-12 p-3 animated wow zoomIn" data-wow-delay="1s">
+                        <div class="card">
+                            <img class="card-img-top img-thumbnail" src="accets/images/smart_centre/Activities/Activity (3).jpg" alt="Title">
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-4 col-sm-4 col-xs-12 p-3 animated wow zoomIn" data-wow-delay="1s">
+                        <div class="card">
+                            <img class="card-img-top img-thumbnail" src="accets/images/smart_centre/Activities/Activity (4).jpg" alt="Title">
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-4 col-sm-4 col-xs-12 p-3 animated wow zoomIn" data-wow-delay="1s">
+                        <div class="card">
+                            <img class="card-img-top img-thumbnail" src="accets/images/smart_centre/Activities/Activity (5).jpg" alt="Title">
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-4 col-sm-4 col-xs-12 p-3 animated wow zoomIn" data-wow-delay="1s">
+                        <div class="card">
+                            <img class="card-img-top img-thumbnail" src="accets/images/smart_centre/Activities/Activity (6).jpg" alt="Title">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Progress -->
+    <!-- <section>
+        <div class="container animated wow slideInUp">
+            <div class="row text-center p-5">
+                <h1>Target/Achievement</h1>
+            </div>
+            <div class="row text-center" id="progressbg">
+                <img class="imgtarget" src="accets/images/smart_centre/T-A-P/Target-Achievement 1.jpg" alt="">
+                <div id="btn-bg">
+                    <a name="" id="donate_btn" class="btn btn-warning " href="#" role="button">Donate</a>
+                </div>
+            </div>
+        </div>
+
+            <div class="row w-100 animated wow slideInUp">
+                <div class="col-6">
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis, iure illum impedit assumenda facere ipsa accusamus molestias enim nihil magni fugiat saepe quam corrupti dolore veniam modi corporis ad eveniet.
+                    </p>
+                    <a name="" id="donate_btn" class="btn btn-primary" href="#" role="button">Donate</a>
+                </div>
+                <div class="col-6">
+                    <img class="imgtarget" src="accets/images/smart_centre/T-A-P/Target-Achievement 1.jpg" alt="">
+                </div>
+            </div>
+    </section> -->
+
+    <section id="progress_smart_centre">
+        <div class="container animated wow slideInUp" id="targetcentre">
+            <div class="row p-5" id="heading_background">
+                <div class="col-12">
+                    <h1 class="text-center display-1">Our Progress</h1>
+                </div>
+            </div>
+            <div class="row animated wow slideInUp">
+                <div class="col-12">  
+                    <img width="100%" class="imgtarget" src="accets/images/smart_centre/T-A-P/Target-Achievement.jpg" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What Students Say! -->
+    <section>
+        <div class="container-fluid animated wow slideInUp">
+            <div class="row text-center p-5">
+                <div class="col-12">
+                    <h1 class="display-1">What Students Say</h1>
+                </div>
+            </div>
+
+            <div class="container animated wow slideInUp">
+                <div id="studentview" class="carousel slide" data-bs-ride="carousel">
+                    <ol class="carousel-indicators">
+                        <li data-bs-target="#studentview" data-bs-slide-to="0" class="active" aria-current="true" aria-label="First slide"></li>
+                        <li data-bs-target="#studentview" data-bs-slide-to="1" aria-label="Second slide"></li>
+                        <li data-bs-target="#studentview" data-bs-slide-to="2" aria-label="Third slide"></li>
+                        <li data-bs-target="#studentview" data-bs-slide-to="3" aria-label="Third slide"></li>
+                        <li data-bs-target="#studentview" data-bs-slide-to="4" aria-label="Third slide"></li>
+                        <li data-bs-target="#studentview" data-bs-slide-to="5" aria-label="Third slide"></li>
+                        <li data-bs-target="#studentview" data-bs-slide-to="6" aria-label="Third slide"></li>
+                        <li data-bs-target="#studentview" data-bs-slide-to="7" aria-label="Third slide"></li>
+                    </ol>
+                    <div class="carousel-inner" role="listbox">
+                        <div class="carousel-item active">
+                            <div class="row">
+                                <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+                                    <img width="100%" src="accets/images/Smart_Centre_Success_Stories/2021-2022/1 koti 21-22 Success stories.jpg" class="d-block w-100" alt="...">
+                                </div>
+                                <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12 p-5">
+                                    <h3>Tammisetti Naga Priyanka</h3>
+                                    <p class="blockquote">
+                                        “Thank you HCHW for supporting me in gaining confidence and showing me the right path for the start of my long career, 
+                                        I am in debt to the SMART faculty for giving me the boost in excelling at my job. I thank my parents for giving me this beautiful life, 
+                                        I thank the HCHW SMART Centre Team.” – Priyanka.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="row">
+                                <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+                                    <img width="100%" src="accets/images/Smart_Centre_Success_Stories/2021-2022/2 koti 21-22 Success stories.jpg" class="d-block w-100" alt="...">
+                                </div>
+                                <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12 p-5">
+                                    <h3>V.Rakesh Kumar</h3>
+                                    <p class="blockquote">
+                                        “I sincerely thank the HCHW SMART team for providing me with the necessary skills and
+                                        building the much needed confidence in me, which helped me to get my dream job in a reputed
+                                        company. Thanking all the faculty and staff who made my dream come true.” – Rakesh.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="row">
+                                <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+                                    <img width="100%" src="accets/images/Smart_Centre_Success_Stories/2021-2022/3 koti 21-22 Success stories.jpg" class="d-block w-100" alt="...">
+                                </div>
+                                <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12 p-5">
+                                    <h3>Pabbathi Divya</h3>
+                                    <p class="blockquote">
+                                        “Thank you HCHW and Tech Mahindra foundation for supporting me in gaining
+                                        confidence and showing me the right path for the start of my long career, I am in
+                                        debt to the SMART faculty for giving me the boost in excelling at my job. I thank my
+                                        parents for giving me this beautiful life, I thank the HCHW management.”-Pabbathi
+                                        Divya.
+                                    </p>
+                                </div>
+                            </div>                        
+                        </div>
+                        <div class="carousel-item">
+                            <div class="row">
+                                <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+                                    <img width="100%" src="accets/images/Smart_Centre_Success_Stories/2021-2022/4 koti 21-22 Success stories.jpg" class="d-block w-100" alt="...">
+                                </div>
+                                <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12 p-5">
+                                    <h3>Shiva Kumar</h3>
+                                    <p class="blockquote">
+                                        “I sincerely thank HCHW SMART team for providing me with the necessary skills and building
+                                        the much needed confidence in me, which helped me to get a finance related job. Thanking all
+                                        the faculty and staff who made my dream come true”
+                                    </p>
+                                </div>
+                            </div>                        
+                        </div>
+                        <div class="carousel-item">
+                            <div class="row">
+                                <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+                                    <img width="100%" src="accets/images/Smart_Centre_Success_Stories/2021-2022/6 koti 21-22 Success stories.jpg" class="d-block w-100" alt="...">
+                                </div>
+                                <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12 p-5">
+                                    <h3>Parshu Ram , G.Varsha , Pooja Kumari , Narmada</h3>
+                                    <p class="blockquote">
+                                        “We always feel that Life is all about CHANCES and OPPORTUNITIES. Never leave anything to CHANCE and never let an OPPORTUNITY get away
+                                    </p>
+                                </div>
+                            </div>                        
+                        </div>
+                        <div class="carousel-item">
+                            <div class="row">
+                                <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+                                    <img width="100%" src="accets/images/Smart_Centre_Success_Stories/2021-2022/7 koti 21-22 Success stories.jpg" class="d-block w-100" alt="...">
+                                </div>
+                                <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12 p-5">
+                                    <h3>G.Shiva Shankar</h3>
+                                    <p class="blockquote">
+                                        “I thank my friend for explaining me about the course which has helped me in learning new
+                                        skills and support my family, at the same time I also thank HCHW SMART team for organizing
+                                        such a great programme which is rewriting the careers and giving hope for so many needy
+                                        unemployed youth.”
+                                    </p>
+                                </div>
+                            </div>                        
+                        </div>
+                        <div class="carousel-item">
+                            <div class="row">
+                                <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+                                    <img width="100%" src="accets/images/Smart_Centre_Success_Stories/2021-2022/8 koti 21-22 Success stories.jpg" class="d-block w-100" alt="...">
+                                </div>
+                                <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12 p-5">
+                                    <h3>Tanveer Ur Rahman</h3>
+                                    <p class="blockquote">
+                                        “I was nervous after many attempts of job trials after graduation. But my friend’s advice to join
+                                        HCHW SMART has turned my life. The team has always been inspiring and motivating. Their
+                                        support fetched me a job finally. I would thank the entire team of HCHW SMART” says Tanveer.
+                                    </p>
+                                </div>
+                            </div>                        
+                        </div>
+                        <div class="carousel-item">
+                            <div class="row">
+                                <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+                                    <img width="100%" src="accets/images/Smart_Centre_Success_Stories/2021-2022/9 koti 21-22 Success stories.jpg" class="d-block w-100" alt="...">
+                                </div>
+                                <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12 p-5">
+                                    <h3>name</h3>
+                                    <p class="blockquote">
+                                        “ I have no words to express my thanks to the HCHW SMART Centre as they have
+                                        helped me a lot to live my life again and I have also realized a very important thing
+                                        in life that. In life, NO ONE and NOTHING will help you until you start helping
+                                        YOURSELF”, says Praveen.
+                                        Thank You …HCHW- TMF Management &amp; SMART team.
+                                    </p>
+                                </div>
+                            </div>                        
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#studentview" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#studentview" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- <section>
+        <div class="owl-carousel owl-theme">
+            <div class="item">
+                <h4>1</h4>
+            </div>
+            <div class="item">
+                <h4>2</h4>
+            </div>
+            <div class="item">
+                <h4>3</h4>
+            </div>
+            <div class="item">
+                <h4>4</h4>
+            </div>
+            <div class="item">
+                <h4>5</h4>
+            </div>
+            <div class="item">
+                <h4>6</h4>
+            </div>
+            <div class="item">
+                <h4>7</h4>
+            </div>
+            <div class="item">
+                <h4>8</h4>
+            </div>
+            <div class="item">
+                <h4>9</h4>
+            </div>
+            <div class="item">
+                <h4>10</h4>
+            </div>
+            <div class="item">
+                <h4>11</h4>
+            </div>
+            <div class="item">
+                <h4>12</h4>
+            </div>
+        </div> -->
+        
+        <!-- custom JS code after importing jquery and owl -->
+        <!-- <script type="text/javascript">
+            $(document).ready(function () {
+                $(".owl-carousel").owlCarousel();
+            });
+        
+            $('.owl-carousel').owlCarousel({
+                loop: true,
+                margin: 10,
+                nav: true,
+                responsive: {
+                    0: {
+                        items: 1
+                    },
+                    600: {
+                        items: 3
+                    },
+                    1000: {
+                        items: 5
+                    }
+                }
+            })
+        </script>
+    </section> -->
+
+    <!-- footer-->
+    <section>
+        <footer class="" id="top_footer" style="background-color: #003220;">
+            <div class="container" style="background-color: #003220;">
+                <div class="row" id="footer_menu">
+                    <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 p-3">
+                        <div class="text_footer text-light p-3">
+    
+                            <ul style="list-style: none;">
+                                <li>
+                                    <h4>Find Us at</h4>
+                                </li>
+                                <li> </li>
+                                <li>Hyderabad Council of Human Welfare</li>
+                                <li>#12-2-790/56</li>
+                                <li>Ayodhya Nagar Colony</li>
+                                <li>Mehdipatnam</li>
+                                <li>Hyderabad - 500028</li>
+                                <li>Telangana - INDIA</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 p-3">
+                        <div class="text_footer text-light p-3">
+    
+                            <ul style="list-style: none;">
+                                <li>
+                                    <h4>Quick Links</h4>
+                                </li>
+                                <li>
+                                     
+                                </li>
+                                <li>
+                                    <a class="text-decoration-none text-light"
+                                        href="contact.html">Contact Us</a> <br>
+                                </li>
+                                <li>
+                                    <a class="text-decoration-none text-light"
+                                        href="join_us_as_intern_volunteer.html">Career</a> <br>
+                                </li>
+                                <li>
+                                    <a class="text-decoration-none text-light" href="terms_conditions.html">Terms &
+                                        Conditions</a> <br>
+                                </li>
+                                <li>
+                                    <a class="text-decoration-none text-light" href="privacy_policy.html">Privacy Policy</a>
+                                </li>
+    
+                                <li>
+                                    <a class="text-decoration-none text-light" href="sponsor_a_child.html">Sponsor a
+                                        Child</a> <br>
+                                </li>
+                                <li>
+                                    <a target="_blank"
+                                        class="btn rounded-pill px-5 mt-3 text-decoration-none footer-donate-btn"
+                                        href="donate.html">Donate</a> <br>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 p-3">
+                        <div class="text_footer text-light p-3">
+    
+                            <ul style="list-style: none;">
+                                <li>
+                                    <h4>Contacts</h4>
+                                </li>
+                                <li> </li>
+                                <li>
+                                    Email Address :
+                                    <a class="text-decoration-none text-light" href="mailto:info@hchw.org">
+                                        info@hchw.org</a>
+                                </li>
+                                <li class="mt-3">
+                                    Mobile Number :
+                                    <a class="text-decoration-none text-light " href="tel:+918978984441"> +918978984441</a>
+                                </li>
+                                <li>
+                                    <a class="text-decoration-none text-light " href="tel:+918019088778"> +918019088778</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 p-3">
+                        <div class="text_footer text-light p-3">
+                            <div class="map_text">
+                                <h4>Map</h4>
+                                <h6> </h6>
+                            </div>
+                            <div class="google-map">
+                                <iframe frameborder="0" style="border: 0" width="100%"
+                                    src="https://www.google.com/maps/embed/v1/place?key=AIzaSyA0Dx_boXQiwvdz8sJHoYeZNVTdoWONYkU&amp;q=place_id:ChIJL_T7hhyXyzsR-730iOCU0Oc"
+                                    allowfullscreen="">
+                                </iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container-fluid p-3" style="background-color: #002416;">
+                <div class="" id="follow_footer">
+                    <div class="row justify-content-center">
+                        <div class="col-12 text-center text-light">
+                            <h1>Follow Us On</h1>
+                        </div>
+                        <div class="col-lg-4 col-md-6 col-sm-4 col-xs-12 text-center">
+                            <a target="_blank" href="https://www.instagram.com/hchworg"><img width="50px" class="m-1 p-1"
+                                    src="accets/images/instagram.png" alt="instagram"></a>
+                            <a target="_blank" href="https://www.facebook.com/profile.php?id=100086393353962"><img
+                                    width="50px" class="m-1 p-1" src="accets/images/facebook.png" alt="Facebook"></a>
+                            <a target="_blank" href="https://www.twitter.com/hchworg"><img width="50px" class="m-1 p-1"
+                                    src="accets/images/twitter.png" alt="Twitter"></a>
+                            <a target="_blank" href="https://www.youtube.com/channel/UCzJV61ZLWmTgltaqQ3CvvHA"><img
+                                    width="50px" class="m-1 p-1" src="accets/images/youtube.png" alt="fa-youtube"></a>
+                            <a target="_blank"
+                                href="https://www.linkedin.com/in/hyderabad-council-of-human-welfare-hchw-39b7b4252/"><img
+                                    width="50px" class="m-1 p-1" src="accets/images/linkedin.png" alt="LinkedIn"></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container-fluid" style="background-color: #001d16;">
+                <div class="row justify-content-center">
+                    <div class="col-6 p-3">
+                        <p class="text-center text-light">
+                            <i class="fas fa-copyright fa-lg fa-fw"></i> 2022 | HCHW - All Rights Reserved
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </section>
+    
+</body>
+</html>

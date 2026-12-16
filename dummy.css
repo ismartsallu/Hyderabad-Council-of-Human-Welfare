@@ -1,0 +1,94 @@
+
+
+.slider{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+.slider-img{
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+    min-height: auto;
+    overflow: hidden;
+
+}
+.slider-txt{
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+
+}
+.slider-txt h1{
+    font-size: 200px;
+    color: #fff;
+    text-align: left;
+    margin-top: 5%;
+    margin-left: 10%;
+
+}
+.slider-txt p{
+    font-size: 100px;
+    color: #fff;
+    text-align: left;
+    overflow: hidden;
+    margin-left: 10%;
+}
+@media (max-width : 720px){
+    .slider-txt h1{
+        font-size: 40px;
+        color: #fff;
+        text-align: left;
+        margin-top: 10%;
+        margin-left: 10%;
+    }
+    .slider-txt p{
+        font-size: 25px;
+        color: #fff;
+        text-align: left;
+        margin-left: 10%;
+    }
+    .sloder{
+        width: 100%;
+        height: 250px;
+    }
+}
+
+.impact-pages{
+    position: relative; 
+    width: 360px; 
+    height: 320px;
+}
+.image{
+    position: absolute; 
+    width: 360px;
+}
+
+.black-shade{
+    background-color: black; 
+    position: absolute;
+    width: 100%; 
+    height: 320px; 
+    opacity: 50%;
+}
+.text-box{
+    position: absolute; 
+    transform: translate(-50%, -50%); 
+    top: 50%; 
+    left: 50%; 
+    color: white; 
+    line-height: 5rem;
+}
+.text-box a{
+    background-color: #ffffff;
+    color: #000;
+    outline: none;
+}
+.text-box a:hover{
+    background-color: #ffdd01;
+    color: #000;
+    outline: none;
+    border: none;
+}

@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <title>DMR School Gallery - HCHW</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" type="text/css" href="dummy.css">
+    <link rel="stylesheet" type="text/css" href="Style.css">
+
+    <!-- Google Fonts -->
+	<link href="https://fonts.googleapis.com/css?family=Roboto:400,400i,500,500i,700,700i" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
+        integrity="sha512-tS3S5qG0BlhnQROyJXvNjeEM4UpMXHrQfTGmbQ1gKmelCxlSEBUaxhRBj/EFTzpbP4RVSrpEikbmdJobCvhE3g=="
+        crossorigin="anonymous" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"
+        integrity="sha512-sMXtMNL1zRzolHYKEujM2AqCLUR9F2C4/05cdbxjjLSRvMQIciEPCQZo++nk7go3BtSuK9kfa/s+a4f4i5pLkw=="
+        crossorigin="anonymous" />
+
+  
+    <!-- Owl Carousel -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    
+            <!-- Libraries Stylesheet -->
+            <link href="lib/animate/animate.min.css" rel="stylesheet">
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+            <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+        
+            <!--Jquery -->
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ==" crossorigin="anonymous"></script>
+        
+
+    <!-- CSS only -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha383col-md-3-0evHe/X+R7YkIZDRvuzKMRqM+OrBnVFBL6DOitfPri3col-md-3tjfHxaWutUpFmBp3col-md-3vmVor"
+        crossorigin="anonymous">
+    <!-- JavaScript Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/js/bootstrap.bundle.min.js"
+        integrity="sha383col-md-3-pprn3073KE6tl6bjs2QrFaJGz5/SUsLqktiwsUTF55Jfv3qYSDhgCecCxMW52nD2"
+        crossorigin="anonymous">
+        </script>
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.2.0/css/all.css"
+        integrity="sha384-hWVjflwFxL6sNzntih27bfxkr27PmbbK/iSvJ+a4+0owXq79v+lsFkW54bOGbiDQ" crossorigin="anonymous">
+
+    <script type="text/javascript">
+        document.addEventListener("DOMContentLoaded", function () {
+
+            window.addEventListener('scroll', function () 
+            {
+
+                if (window.scrollY > 200) {
+                    document.getElementById('navbar_top').classList.add('fixed-top');
+                    // add padding top to show content behind navbar
+                    navbar_height = document.querySelector('.navbar').offsetHeight;
+                    document.body.style.paddingTop = navbar_height + 'px';
+                } else {
+                    document.getElementById('navbar_top').classList.remove('fixed-top');
+                    // remove padding top from body
+                    document.body.style.paddingTop = '0';
+                }
+            });
+            
+        });
+            // DOMContentLoaded  end
+    </script>
+
+    <style type="text/css">
+        .fixed-top {
+            top: -40px;
+            transform: translateY(40px);
+            transition: transform .3s;
+        }
+    </style>
+</head>
+
+<body>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js" integrity="sha512-Eak/29OTpb36LLo2r47IpVzPBLXnAMPAVypbSZiZ4Qkf8p/7S/XRG5xp7OKWPPYfJT6metI+IORkR5G8F900+g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="js/wow.min.js"></script> 
+        <script>
+            new WOW().init();
+        </script>
+
+
+    <!-- navigation bar -->
+    <section>
+        <nav id="navbar_top" class="navbar navbar-expand-lg bg-white">
+            <div class="container">
+                <a class="navbar-brand" href="index.html"><img src="accets/images/hchw old Logo.png" width="200px"
+                        height="50px" alt=""></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main_nav"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="main_nav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html"> Home </a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"> Who we are </a>
+                            <ul class="dropdown-menu dropdown-menu-right">
+                                <li><a class="dropdown-item" href="profile.html" > Profile </a></li>
+                                <li><a class="dropdown-item" href="board_members.html" > Board Members </a></li>
+                                <li><a class="dropdown-item" href="partners.html" > Partners </a></li>
+                                <li><a class="dropdown-item" href="historical_moments.html" > Golden Moments </a></li>
+                            </ul>
+                        </li>
+            
+                        <li class="nav-item dropdown">
+                            <a class="nav-link  dropdown-toggle" href="#" data-bs-toggle="dropdown"> What we do </a>
+                            <ul class="dropdown-menu dropdown-menu-right">
+                                <li><a class="dropdown-item" href="dmrschool.html" > DMR School</a></li>
+                                <li><a class="dropdown-item" href="mobile_clinic.html" > Mobile Clinic </a></li>
+                                <li><a class="dropdown-item" href="smart_centre.html" > Smart Centre </a></li>
+                                <li><a class="dropdown-item" href="udaan.html" > Udaan </a></li>
+                                <li><a class="dropdown-item" href="sahara.html" > Sahara </a></li>
+                                <li><a class="dropdown-item" href="rozgar.html" > Rozgar Konnect </a></li>
+
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"> Donate </a>
+                            <ul class="dropdown-menu dropdown-menu-right">
+                                <li><a class="dropdown-item" href="sponsor_a_child.html" > Sponsor a Child </a></li>
+                                <li><a class="dropdown-item" href="dus_ka_dum.html" > Dus ka Dum </a></li>
+                                <li><a class="dropdown-item" href="donate_news_paper.html" > Donate News Paper </a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="impact.html" > Impact </a></li>
+                        <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown"> Events </a>
+                                <ul class="dropdown-menu dropdown-menu-right">
+                                    <li><a class="dropdown-item" href="kerintalu_event.html">Kerintalu</a></li>
+                                    <li><a class="dropdown-item" href="kites_event.html">Kites Day</a></li>
+                                    <li><a class="dropdown-item" href="darpan_event.html">Darpan</a></li>
+                                    <li><a class="dropdown-item" href="bachpan_uthsav_event.html">BachpanUtsav</a></li>
+                                    <li><a class="dropdown-item" href="pratibhimb_event.html">Pratibhimb</a></li>
+                                </ul>
+                        </li>                       
+                        <div class="d-flex my-2 my-lg-0">
+                                <a href="shop.html" >
+                                    <button class="btn btn-outline-danger my-2 my-sm-0" type="submit">SHOP → <i
+                                            class="fas fa-shopping-cart fa-lg fa-fw"></i>
+                                    </button>
+                                </a>
+                        </div>
+                    </ul>
+                </div> <!-- navbar-collapse.// -->
+            </div> <!-- container-fluid.// -->
+        </nav>
+    </section>
+
+
+    <section>
+        <!-- DMR School Page Content -->
+        <div class="container">
+    
+            <h1 id="dmrgal" class="fw-light text-center  mt-4 mb-0 display-1 animated wow flash">DMR School</h1>
+    
+            <hr class="mt-2 mb-5">
+    
+            <div class="row text-center text-lg-start">
+    
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/dmr (1).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/dmr (2).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/dmr (3).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/dmr (4).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/dmr (5).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/dmr (6).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/dmr (7).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/dmr (8).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/dmr (9).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/dmr (10).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/dmr (11).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/dmr (12).jpg" alt="">
+                </div>
+            </div>
+            <!-- Deloitte -->
+            <div class="row text-center text-lg-start">
+    
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (14).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (2).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (3).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (4).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (5).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (6).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (7).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (8).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (9).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (10).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (11).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (12).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (14).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (14).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (15).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (16).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (17).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (18).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (19).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (20).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (21).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (22).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (23).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (24).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (25).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (26).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (27).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (28).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (29).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (30).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (31).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (32).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (33).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (34).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (35).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (36).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (37).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (38).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (39).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (40).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (41).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (42).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (43).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (44).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (45).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (46).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (47).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (48).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (49).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (50).jpg" alt="">
+                </div>
+                
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (51).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (52).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (53).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (54).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (55).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (56).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (57).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (58).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (59).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (60).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (61).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (62).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (63).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (64).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (65).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (66).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (67).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (68).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (69).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (70).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (71).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (72).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (73).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (74).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (75).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (76).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (77).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (78).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (79).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (80).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (81).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (82).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (83).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (84).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (85).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (86).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (87).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (88).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (89).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (90).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (91).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (92).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (93).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (94).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (95).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (96).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (97).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (98).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (99).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (100).jpg" alt="">
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (101).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (102).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (103).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (104).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (105).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (106).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (107).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (108).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (109).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (110).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (111).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (112).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (113).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (114).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (115).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (116).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (117).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (118).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (119).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (120).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (121).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (122).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (123).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (124).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (125).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (126).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (127).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (128).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (129).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (130).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (131).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (132).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (133).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (134).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (135).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (136).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (137).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (138).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (139).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (140).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (141).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (142).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (143).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (144).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (145).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (146).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (147).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (148).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (149).jpg" alt="">
+                </div>
+                <div class="col-lg-3 col-md-4 col-6 mt-4 animated wow zoomIn">
+                        <img class="img-fluid img-thumbnail" src="accets/images/Gallery/DMR School/Deloitte/Deloitte (150).jpg" alt="">
+                </div>
+                
+            </div>
+            
+        </div>
+    </section>
+    
+
+
+
+    <!-- footer-->
+    <section>
+        <footer class="" id="top_footer" style="background-color: #003220;">
+            <div class="container" style="background-color: #003220;">
+                <div class="row" id="footer_menu">
+                    <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 p-3">
+                        <div class="text_footer text-light p-3">
+    
+                            <ul style="list-style: none;">
+                                <li>
+                                    <h4>Find Us at</h4>
+                                </li>
+                                <li> </li>
+                                <li>Hyderabad Council of Human Welfare</li>
+                                <li>#12-2-790/56</li>
+                                <li>Ayodhya Nagar Colony</li>
+                                <li>Mehdipatnam</li>
+                                <li>Hyderabad - 500028</li>
+                                <li>Telangana - INDIA</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 p-3">
+                        <div class="text_footer text-light p-3">
+    
+                            <ul style="list-style: none;">
+                                <li>
+                                    <h4>Quick Links</h4>
+                                </li>
+                                <li>
+                                     
+                                </li>
+                                <li>
+                                        <a class="text-decoration-none text-light"
+                                            href="contact.html">Contact Us</a> <br>
+                                    </li>
+                                <li>
+                                    <a class="text-decoration-none text-light"
+                                        href="join_us_as_intern_volunteer.html">Career</a> <br>
+                                </li>
+                                <li>
+                                    <a class="text-decoration-none text-light" href="terms_conditions.html">Terms &
+                                        Conditions</a> <br>
+                                </li>
+                                <li>
+                                    <a class="text-decoration-none text-light" href="privacy_policy.html">Privacy Policy</a>
+                                </li>
+    
+                                <li>
+                                    <a class="text-decoration-none text-light" href="sponsor_a_child.html">Sponsor a
+                                        Child</a> <br>
+                                </li>
+                                <li>
+                                    <a target="_blank"
+                                        class="btn rounded-pill px-5 mt-3 text-decoration-none footer-donate-btn"
+                                        href="donate.html">Donate</a> <br>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 p-3">
+                        <div class="text_footer text-light p-3">
+    
+                            <ul style="list-style: none;">
+                                <li>
+                                    <h4>Contacts</h4>
+                                </li>
+                                <li> </li>
+                                <li>
+                                    Email Address :
+                                    <a class="text-decoration-none text-light" href="mailto:info@hchw.org">
+                                        info@hchw.org</a>
+                                </li>
+                                <li class="mt-3">
+                                    Mobile Number :
+                                    <a class="text-decoration-none text-light " href="tel:+918978984441"> +918978984441</a>
+                                </li>
+                                <li>
+                                    <a class="text-decoration-none text-light " href="tel:+918019088778"> +918019088778</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-6 col-xs-12 p-3">
+                        <div class="text_footer text-light p-3">
+                            <div class="map_text">
+                                <h4>Map</h4>
+                                <h6> </h6>
+                            </div>
+                            <div class="google-map">
+                                <iframe frameborder="0" style="border: 0" width="100%"
+                                    src="https://www.google.com/maps/embed/v1/place?key=AIzaSyA0Dx_boXQiwvdz8sJHoYeZNVTdoWONYkU&amp;q=place_id:ChIJL_T7hhyXyzsR-730iOCU0Oc"
+                                    allowfullscreen="">
+                                </iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container-fluid p-3" style="background-color: #002416;">
+                <div class="" id="follow_footer">
+                    <div class="row justify-content-center">
+                        <div class="col-12 text-center text-light">
+                            <h1>Follow Us On</h1>
+                        </div>
+                        <div class="col-lg-4 col-md-6 col-sm-4 col-xs-12 text-center">
+                            <a target="_blank" href="https://www.instagram.com/hchworg"><img width="50px" class="m-1 p-1"
+                                    src="accets/images/instagram.png" alt="instagram"></a>
+                            <a target="_blank" href="https://www.facebook.com/profile.php?id=100086393353962"><img
+                                    width="50px" class="m-1 p-1" src="accets/images/facebook.png" alt="Facebook"></a>
+                            <a target="_blank" href="https://www.twitter.com/hchworg"><img width="50px" class="m-1 p-1"
+                                    src="accets/images/twitter.png" alt="Twitter"></a>
+                            <a target="_blank" href="https://www.youtube.com/channel/UCzJV61ZLWmTgltaqQ3CvvHA"><img
+                                    width="50px" class="m-1 p-1" src="accets/images/youtube.png" alt="fa-youtube"></a>
+                            <a target="_blank"
+                                href="https://www.linkedin.com/in/hyderabad-council-of-human-welfare-hchw-39b7b4252/"><img
+                                    width="50px" class="m-1 p-1" src="accets/images/linkedin.png" alt="LinkedIn"></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container-fluid" style="background-color: #001d16;">
+                <div class="row justify-content-center">
+                    <div class="col-6 p-3">
+                        <p class="text-center text-light">
+                            <i class="fas fa-copyright fa-lg fa-fw"></i> 2022 | HCHW - All Rights Reserved
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </section>
+    
+
+
+</body>
+
+</html>
